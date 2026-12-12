@@ -1,0 +1,82 @@
+[
+  {
+    "id": "imperium",
+    "index": 0,
+    "nameZh": "人類帝國",
+    "nameEn": "IMPERIUM OF MAN",
+    "color": "#D8B048",
+    "borderColor": "#FFE28A",
+    "expansionType": "radial-core",
+    "descriptionZh": "以神聖泰拉與星炬為核心，透過阿斯塔特軍團與帝國海軍維持銀河疆域。"
+  },
+  {
+    "id": "chaos",
+    "index": 1,
+    "nameZh": "混沌勢力",
+    "nameEn": "FORCES OF CHAOS",
+    "color": "#DC1E38",
+    "borderColor": "#FF5270",
+    "expansionType": "rift-corruption",
+    "descriptionZh": "自恐懼之眼、大漩渦與亞空間大裂隙湧出的叛亂軍團與惡魔狂潮。"
+  },
+  {
+    "id": "orks",
+    "index": 2,
+    "nameZh": "歐克獸人",
+    "nameEn": "ORK WAAAGH!",
+    "color": "#F26419",
+    "borderColor": "#FFA65C",
+    "expansionType": "waaagh-clusters",
+    "descriptionZh": "散佈銀河邊疆與廢墟星區的綠皮部落，不時集結為席捲星系的 WAAAGH!。"
+  },
+  {
+    "id": "aeldari",
+    "index": 3,
+    "nameZh": "靈族",
+    "nameEn": "AELDARI",
+    "color": "#3370FF",
+    "borderColor": "#8CB3FF",
+    "expansionType": "webway-enclaves",
+    "descriptionZh": "依託方舟世界與網道節點運作的古老星靈，謹慎干預銀河命運。"
+  },
+  {
+    "id": "necrons",
+    "index": 4,
+    "nameZh": "太空死靈",
+    "nameEn": "NECRONS",
+    "color": "#00E5D8",
+    "borderColor": "#85FFF8",
+    "expansionType": "tomb-awakening",
+    "descriptionZh": "沉睡六千萬年的古聖仇敵，於 M41 末期在帝國腹地與邊疆以電青高斯光點接連甦醒。"
+  },
+  {
+    "id": "tyranids",
+    "index": 5,
+    "nameZh": "泰倫蟲族",
+    "nameEn": "TYRANIDS",
+    "color": "#AA38F5",
+    "borderColor": "#DF9BFF",
+    "expansionType": "extragalactic-tendrils",
+    "descriptionZh": "自銀河系外黑暗虛空入侵的蟲巢艦隊，以生物觸鬚吞噬東部與西部星域。"
+  },
+  {
+    "id": "tau",
+    "index": 6,
+    "nameZh": "鈦帝國",
+    "nameEn": "T'AU EMPIRE",
+    "color": "#DCE8F2",
+    "borderColor": "#FFFFFF",
+    "expansionType": "eastern-sphere",
+    "descriptionZh": "崛起於東部邊疆達摩克利斯灣的年輕科技帝國，穩步擴張上善之道領域。"
+  },
+  {
+    "id": "lion",
+    "index": 7,
+    "nameZh": "獅王守護國",
+    "nameEn": "LION'S PROTECTORATE",
+    "color": "#1A8F46",
+    "borderColor": "#54E88A",
+    "expansionType": "nihilus-bastion",
+    "descriptionZh": "萊恩·艾爾莊森於 M42.100+ 歸來後在北半暗黑帝國建立的深森綠守護堡壘。"
+  }
+]
