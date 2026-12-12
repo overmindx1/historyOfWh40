@@ -3,6 +3,7 @@ import { ERAS, EraDefinition, InterpolatedEraState } from '../data/eras';
 import { EventPreviewMode, EVENTS, getEventsByEra, HistoricalEvent } from '../data/events';
 import { FACTION_BY_ID, FACTIONS, FactionId } from '../data/factions';
 import { TRACKS } from '../data/tracks';
+import { FleetHoverInfo } from '../scene/FleetModels';
 import { TacticalLayerId } from '../scene/HololithScene';
 
 export interface CogitatorUICallbacks {
@@ -24,6 +25,14 @@ export interface CogitatorUICallbacks {
   onHoverSfx: () => void;
   onClickSfx: () => void;
 }
+
+const ROLE_LABELS_ZH: Record<FleetHoverInfo['role'], string> = {
+  crusade: '遠征主力 // CRUSADE',
+  assault: '進攻突襲 // ASSAULT',
+  defense: '防禦攔截 // DEFENSE',
+  reinforce: '增援推進 // REINFORCE',
+  retreat: '撤退轉進 // RETREAT',
+};
 
 const LAYER_CONFIG: ReadonlyArray<{ id: TacticalLayerId; label: string }> = [
   { id: 'polarGrid', label: '星域網格' },
@@ -79,6 +88,12 @@ export class CogitatorUI {
   private chronicleSubtitleBar!: HTMLElement;
   private chronicleSubtitleKicker!: HTMLElement;
   private chronicleSubtitleText!: HTMLElement;
+
+  // Fleet tactical tooltip refs
+  private fleetTooltipEl!: HTMLElement;
+  private fleetTooltipSwatch!: HTMLElement;
+  private fleetTooltipTitle!: HTMLElement;
+  private fleetTooltipMeta!: HTMLElement;
 
   // Timeline refs
   private eraButtons: HTMLButtonElement[] = [];
@@ -301,6 +316,14 @@ export class CogitatorUI {
           </div>
         </div>
 
+        <div class="chamfer-box fleet-tactical-tooltip" id="fleet-tactical-tooltip" aria-hidden="true">
+          <div class="fleet-tooltip-header">
+            <span class="fleet-tooltip-swatch" id="fleet-tooltip-swatch"></span>
+            <span class="fleet-tooltip-title" id="fleet-tooltip-title"></span>
+          </div>
+          <div class="fleet-tooltip-meta" id="fleet-tooltip-meta"></div>
+        </div>
+
         <button type="button" class="chamfer-btn restore-ui-btn" id="btn-restore-ui">
           [顯示介面 / RESTORE HUD]
         </button>
@@ -444,6 +467,11 @@ export class CogitatorUI {
     this.chronicleSubtitleBar = this.requireEl('#chronicle-subtitle-bar');
     this.chronicleSubtitleKicker = this.requireEl('#chronicle-subtitle-kicker');
     this.chronicleSubtitleText = this.requireEl('#chronicle-subtitle-text');
+
+    this.fleetTooltipEl = this.requireEl('#fleet-tactical-tooltip');
+    this.fleetTooltipSwatch = this.requireEl('#fleet-tooltip-swatch');
+    this.fleetTooltipTitle = this.requireEl('#fleet-tooltip-title');
+    this.fleetTooltipMeta = this.requireEl('#fleet-tooltip-meta');
 
     this.voxStatusBadge = this.requireEl('#vox-status-badge');
     this.voxTrackSelect = this.requireEl<HTMLSelectElement>('#vox-track-select');
@@ -929,6 +957,32 @@ export class CogitatorUI {
         ctx.fillRect(x, Math.max(2, capY), barW, 1.5);
       }
     }
+  }
+
+  public setFleetTooltip(info: FleetHoverInfo | null, clientX: number, clientY: number): void {
+    if (!info || this.pureView || !this.booted) {
+      this.fleetTooltipEl.style.display = 'none';
+      return;
+    }
+
+    const faction = FACTION_BY_ID[info.factionId];
+    const color = faction ? faction.borderColor : '#F0D290';
+    const factionName = faction ? faction.nameEn : info.factionId.toUpperCase();
+    const roleLabel = ROLE_LABELS_ZH[info.role];
+
+    this.fleetTooltipSwatch.style.backgroundColor = color;
+    this.fleetTooltipSwatch.style.boxShadow = `0 0 8px ${color}`;
+    this.fleetTooltipTitle.textContent = info.labelZh;
+    this.fleetTooltipMeta.textContent = `${factionName} // ${roleLabel}`;
+    this.fleetTooltipMeta.style.color = color;
+
+    this.fleetTooltipEl.style.display = 'block';
+    const maxW = Math.max(200, window.innerWidth - 290);
+    const maxH = Math.max(80, window.innerHeight - 86);
+    const left = Math.min(Math.max(12, clientX + 16), maxW);
+    const top = Math.min(Math.max(12, clientY - 14), maxH);
+    this.fleetTooltipEl.style.left = `${left}px`;
+    this.fleetTooltipEl.style.top = `${top}px`;
   }
 
   public dispose(): void {

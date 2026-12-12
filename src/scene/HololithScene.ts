@@ -15,6 +15,7 @@ import {
 } from './constants';
 import { CrusadeRoutesLayer } from './CrusadeRoutesLayer';
 import { EventMarkersLayer } from './EventMarkersLayer';
+import { FleetHoverInfo } from './FleetModels';
 import { GalaxyField } from './GalaxyField';
 import { HololithTable } from './HololithTable';
 import { LandmarksLayer } from './LandmarksLayer';
@@ -27,6 +28,12 @@ export type TacticalLayerId = 'polarGrid' | 'territories' | 'anomalies' | 'route
 export interface HololithSceneCallbacks {
   onSelectEvent?: (event: HistoricalEvent) => void;
   onHoverMarker?: (event: HistoricalEvent | null) => void;
+  onHoverFleet?: (
+    info: FleetHoverInfo | null,
+    screenX: number,
+    screenY: number,
+    isNewHover: boolean
+  ) => void;
   onNihilusHoverChange?: (active: boolean) => void;
   onUserCameraInteract?: () => void;
 }
@@ -70,6 +77,7 @@ export class HololithScene {
 
   private pointerDownPos: { x: number; y: number } | null = null;
   private hoveredEventId: string | null = null;
+  private hoveredFleetId: string | null = null;
   private isHoveringNihilus = false;
 
   private activeTween: CameraTween | null = null;
@@ -162,7 +170,7 @@ export class HololithScene {
     this.anomaliesLayer = new AnomaliesLayer();
     this.scene.add(this.anomaliesLayer.group);
 
-    this.routesLayer = new CrusadeRoutesLayer();
+    this.routesLayer = new CrusadeRoutesLayer(this.modelLoader);
     this.scene.add(this.routesLayer.group);
 
     this.landmarksLayer = new LandmarksLayer(this.modelLoader);
@@ -229,6 +237,7 @@ export class HololithScene {
   public setEventPreview(event: HistoricalEvent | null, mode: EventPreviewMode): void {
     this.eventMarkersLayer.setSelectedEvent(event ? event.id : null);
     this.territoryField.setEventPreview(event, mode);
+    this.routesLayer.setEventFocus(event, mode);
   }
 
   public flyTo(
@@ -308,6 +317,17 @@ export class HololithScene {
     return eventId ? EVENT_BY_ID[eventId] ?? null : null;
   }
 
+  private pickFleetAtPointer(): FleetHoverInfo | null {
+    this.raycaster.setFromCamera(this.pointerNdc, this.camera);
+    const fleetMeshes = this.routesLayer.getInteractiveFleetMeshes();
+    if (fleetMeshes.length === 0) return null;
+
+    const hits = this.raycaster.intersectObjects(fleetMeshes, false);
+    if (hits.length === 0) return null;
+
+    return (hits[0].object.userData.fleetHoverInfo as FleetHoverInfo | undefined) ?? null;
+  }
+
   private handlePointerDown = (event: PointerEvent): void => {
     if (event.button !== 0) return;
     this.pointerDownPos = { x: event.clientX, y: event.clientY };
@@ -323,6 +343,15 @@ export class HololithScene {
       this.eventMarkersLayer.setHoveredEvent(hitId);
       this.renderer.domElement.style.cursor = hitId ? 'pointer' : 'grab';
       this.callbacks.onHoverMarker?.(hitEvent);
+    }
+
+    // Fleet hover check only when not hovering a primary event marker
+    const fleetHit = hitEvent ? null : this.pickFleetAtPointer();
+    const fleetId = fleetHit ? fleetHit.id : null;
+    if (fleetId !== null || this.hoveredFleetId !== null) {
+      const isNewHover = fleetId !== null && fleetId !== this.hoveredFleetId;
+      this.hoveredFleetId = fleetId;
+      this.callbacks.onHoverFleet?.(fleetHit, event.clientX, event.clientY, isNewHover);
     }
 
     // Imperium Nihilus hover check when Cicatrix Maledictum is active
@@ -364,6 +393,10 @@ export class HololithScene {
       this.eventMarkersLayer.setHoveredEvent(null);
       this.renderer.domElement.style.cursor = 'grab';
       this.callbacks.onHoverMarker?.(null);
+    }
+    if (this.hoveredFleetId !== null) {
+      this.hoveredFleetId = null;
+      this.callbacks.onHoverFleet?.(null, 0, 0, false);
     }
     if (this.isHoveringNihilus) {
       this.isHoveringNihilus = false;
@@ -442,7 +475,7 @@ export class HololithScene {
     this.polarGrid.update(elapsed, bassLevel);
     this.territoryField.update(elapsed, delta);
     this.anomaliesLayer.update(elapsed);
-    this.routesLayer.update(elapsed);
+    this.routesLayer.update(elapsed, delta, this.camera.position);
     this.landmarksLayer.update(elapsed, delta, bassLevel);
     this.eventMarkersLayer.update(elapsed, delta);
 

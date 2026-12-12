@@ -10,8 +10,16 @@
     "date": "M30.999",
     "sectorZh": "朦朧星域北方 // 烏蘭諾星區",
     "factionId": "imperium",
-    "coords": [-20, 0.4, -34],
-    "cameraOffset": [4, 42, 52],
+    "coords": [
+      -20,
+      0.4,
+      -34
+    ],
+    "cameraOffset": [
+      4,
+      42,
+      52
+    ],
     "epicSubtitleZh": "M30.999 烏蘭諾星系：帝皇親臨凱旋閱兵，冊封荷魯斯為戰帥，人類大遠征迎來黃金巔峰。",
     "loreZh": "人類帝皇率領影月蒼狼、極限戰士與白疤軍團擊潰盤踞北方的龐大獸人帝國。這場銀河史無前例的勝利象徵人類重新奪回星海主導權，亦是荷魯斯接掌帝國軍權的轉折點。",
     "beforeNoteZh": "事件前：烏蘭諾被龐大的綠色獸人 Waaagh! 帝國盤踞，北方邊疆航線受阻。",
@@ -20,14 +28,90 @@
       "localFactionId": "orks",
       "radius": 22,
       "weight": 1.65,
-      "seedMultipliers": { "12": 1.5, "4": 0.65 }
+      "seedMultipliers": {
+        "4": 0.65,
+        "12": 1.5
+      }
     },
     "afterPreview": {
       "localFactionId": "imperium",
       "radius": 26,
       "weight": 1.75,
-      "seedMultipliers": { "12": 0.45, "4": 1.35 }
-    }
+      "seedMultipliers": {
+        "4": 1.35,
+        "12": 0.45
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-ullanor-orks",
+        "labelZh": "烏蘭諾獸人Waaagh!突襲艦隊",
+        "factionId": "orks",
+        "from": [
+          -12,
+          -52
+        ],
+        "to": [
+          -20,
+          -34
+        ],
+        "arcHeight": 5.5,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-ullanor-crusade",
+        "labelZh": "帝皇大遠征主力遠征艦隊",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          -20,
+          -34
+        ],
+        "arcHeight": 8.5,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-ullanor-triumph",
+        "labelZh": "大遠征北境推進艦隊",
+        "factionId": "imperium",
+        "from": [
+          -20,
+          -34
+        ],
+        "to": [
+          -6,
+          -42
+        ],
+        "arcHeight": 5.2,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-ullanor-rout",
+        "labelZh": "潰散獸人掠奪艇殘部",
+        "factionId": "orks",
+        "from": [
+          -20,
+          -34
+        ],
+        "to": [
+          -34,
+          -46
+        ],
+        "arcHeight": 4.5,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-01-monarchia",
@@ -40,8 +124,16 @@
     "date": "M30.964",
     "sectorZh": "暴風星域 // 庫爾星區",
     "factionId": "imperium",
-    "coords": [-6, 0.3, 24],
-    "cameraOffset": [4, 13, 18],
+    "coords": [
+      -6,
+      0.3,
+      24
+    ],
+    "cameraOffset": [
+      4,
+      13,
+      18
+    ],
     "epicSubtitleZh": "M30.964 完美之城化為灰燼：帝皇嚴懲洛嘉對神性的崇拜，卻暗自種下叛亂的第一顆種子。",
     "loreZh": "因懷言者原體洛嘉將帝皇當作神明傳教而延誤遠征進度，極限戰士奉命在全軍面前夷平莫納奇亞。這次羞辱使洛嘉轉向混沌諸神尋求真理。",
     "beforeNoteZh": "事件前：庫爾星區處於懷言者虔誠的帝國信仰統治之下。",
@@ -55,7 +147,60 @@
       "localFactionId": "imperium",
       "radius": 13,
       "weight": 1.55
-    }
+    },
+    "movements": [
+      {
+        "id": "mv-monarchia-um",
+        "labelZh": "極限戰士懲戒執法艦隊",
+        "factionId": "imperium",
+        "from": [
+          22,
+          24
+        ],
+        "to": [
+          -6,
+          24
+        ],
+        "arcHeight": 7.2,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-monarchia-wb",
+        "labelZh": "懷言者流亡艦隊（轉向恐懼之眼）",
+        "factionId": "chaos",
+        "from": [
+          -6,
+          24
+        ],
+        "to": [
+          -24,
+          -14
+        ],
+        "arcHeight": 8,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-monarchia-guard",
+        "labelZh": "帝國真理駐防巡弋艦隊",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          -6,
+          24
+        ],
+        "arcHeight": 5.5,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-01-nikea",
@@ -68,8 +213,16 @@
     "date": "M30.001",
     "sectorZh": "太陽星域邊陲 // 尼凱亞",
     "factionId": "imperium",
-    "coords": [-24, 0.3, -8],
-    "cameraOffset": [4, 13, 18],
+    "coords": [
+      -24,
+      0.3,
+      -8
+    ],
+    "cameraOffset": [
+      4,
+      13,
+      18
+    ],
     "epicSubtitleZh": "M30 尼凱亞誓言：帝皇頒布靈能禁令，令千瘡百孔的巫術防線在風暴來臨前悄然卸甲。",
     "loreZh": "帝皇召集諸位原體於尼凱亞火山世界裁決智庫館存廢，最終頒布敕令禁止軍團使用靈能。此舉疏離了馬格努斯，並導致千子軍團在不久後的焚燒普羅斯佩羅中淪喪。",
     "beforeNoteZh": "事件前：各軍團智庫館仍自由運用靈能協助星際航行與作戰。",
@@ -83,7 +236,60 @@
       "localFactionId": "imperium",
       "radius": 13,
       "weight": 1.5
-    }
+    },
+    "movements": [
+      {
+        "id": "mv-nikea-aeldari",
+        "labelZh": "靈族邊疆偵查太陽帆艦隊",
+        "factionId": "aeldari",
+        "from": [
+          -44,
+          -8
+        ],
+        "to": [
+          -24,
+          -8
+        ],
+        "arcHeight": 5,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-nikea-conclave",
+        "labelZh": "帝皇大公會議護衛特遣艦隊",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          -24,
+          -8
+        ],
+        "arcHeight": 4.6,
+        "phase": "before",
+        "role": "reinforce",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-nikea-edict",
+        "labelZh": "尼凱亞戒嚴巡邏艦隊",
+        "factionId": "imperium",
+        "from": [
+          -24,
+          -8
+        ],
+        "to": [
+          -15,
+          3
+        ],
+        "arcHeight": 4.2,
+        "phase": "after",
+        "role": "defense",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-02-istvaan",
@@ -96,8 +302,16 @@
     "date": "M31.006",
     "sectorZh": "北方朦朧星域 // 伊斯特凡星系",
     "factionId": "chaos",
-    "coords": [-10, 0.4, -22],
-    "cameraOffset": [6, 24, 30],
+    "coords": [
+      -10,
+      0.4,
+      -22
+    ],
+    "cameraOffset": [
+      6,
+      24,
+      30
+    ],
     "epicSubtitleZh": "M31.006 厄爾加爾窪地：四支叛亂軍團自背後開火，三支忠誠軍團於黑沙之上近乎覆滅。",
     "loreZh": "察覺荷魯斯叛變後，帝國派遣七支軍團登陸伊斯特凡五號鎮壓，未料其中四支支援軍團早已倒戈。鋼鐵之手原體費魯斯·馬努斯戰死，銀河正式全面爆發血色內戰。",
     "beforeNoteZh": "事件前：帝國忠誠派軍團仍掌握北方星域主力兵力。",
@@ -106,14 +320,88 @@
       "localFactionId": "imperium",
       "radius": 16,
       "weight": 1.5,
-      "seedMultipliers": { "9": 0.4 }
+      "seedMultipliers": {
+        "9": 0.4
+      }
     },
     "afterPreview": {
       "localFactionId": "chaos",
       "radius": 20,
       "weight": 1.8,
-      "seedMultipliers": { "9": 1.4 }
-    }
+      "seedMultipliers": {
+        "9": 1.4
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-istvaan-loyal",
+        "labelZh": "忠誠派懲罰先遣艦隊",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          -10,
+          -22
+        ],
+        "arcHeight": 6.8,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-istvaan-traitor",
+        "labelZh": "荷魯斯叛軍伏擊主力艦隊",
+        "factionId": "chaos",
+        "from": [
+          -26,
+          -20
+        ],
+        "to": [
+          -10,
+          -22
+        ],
+        "arcHeight": 5.2,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-istvaan-surge",
+        "labelZh": "叛亂軍團南下突穿泰拉航線",
+        "factionId": "chaos",
+        "from": [
+          -10,
+          -22
+        ],
+        "to": [
+          -14,
+          -6
+        ],
+        "arcHeight": 6,
+        "phase": "after",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-istvaan-shattered",
+        "labelZh": "破碎軍團撤退突圍艦隊",
+        "factionId": "imperium",
+        "from": [
+          -10,
+          -22
+        ],
+        "to": [
+          -24,
+          -4
+        ],
+        "arcHeight": 5,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-02-siege-terra",
@@ -126,8 +414,16 @@
     "date": "M31.014",
     "sectorZh": "太陽星域核心 // 神聖泰拉",
     "factionId": "chaos",
-    "coords": [-15, 0.5, 3],
-    "cameraOffset": [10, 42, 54],
+    "coords": [
+      -15,
+      0.5,
+      3
+    ],
+    "cameraOffset": [
+      10,
+      42,
+      54
+    ],
     "epicSubtitleZh": "M31.014 泰拉軌道燃燒：戰帥九大軍團兵臨皇宮，復仇之魂號上的最終決戰決定人類千年命運。",
     "loreZh": "叛亂大軍突破太陽系外防線並圍攻帝皇皇宮五十五日。聖吉列斯於復仇之魂號壯烈犧牲，帝皇親手抹殺荷魯斯卻重傷垂危，最終永遠坐上黃金王座維持星炬不熄。",
     "beforeNoteZh": "事件前：荷魯斯艦隊構築包圍網，猩紅混沌之力壓迫太陽星域核心。",
@@ -136,14 +432,90 @@
       "localFactionId": "chaos",
       "radius": 24,
       "weight": 1.85,
-      "seedMultipliers": { "8": 1.4, "0": 0.7 }
+      "seedMultipliers": {
+        "0": 0.7,
+        "8": 1.4
+      }
     },
     "afterPreview": {
       "localFactionId": "imperium",
       "radius": 28,
       "weight": 1.75,
-      "seedMultipliers": { "8": 0.35, "0": 1.35 }
-    }
+      "seedMultipliers": {
+        "0": 1.35,
+        "8": 0.35
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-terra-horus",
+        "labelZh": "戰帥荷魯斯復仇之魂主力艦隊",
+        "factionId": "chaos",
+        "from": [
+          -10,
+          -22
+        ],
+        "to": [
+          -15,
+          3
+        ],
+        "arcHeight": 7.8,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-terra-flank",
+        "labelZh": "叛軍大漩渦側翼包抄艦隊",
+        "factionId": "chaos",
+        "from": [
+          10,
+          -4
+        ],
+        "to": [
+          -15,
+          3
+        ],
+        "arcHeight": 6.5,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-terra-relief",
+        "labelZh": "極限戰士破圍馳援大艦隊",
+        "factionId": "imperium",
+        "from": [
+          22,
+          24
+        ],
+        "to": [
+          -15,
+          3
+        ],
+        "arcHeight": 8.8,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-terra-chaos-rout",
+        "labelZh": "叛軍潰退逃往恐懼之眼",
+        "factionId": "chaos",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          -28,
+          -22
+        ],
+        "arcHeight": 7.2,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 2
+      }
+    ]
   },
   {
     "id": "ev-02-calth",
@@ -156,8 +528,16 @@
     "date": "M31.007",
     "sectorZh": "極限星域 // 奧特拉瑪五百世界",
     "factionId": "chaos",
-    "coords": [22, 0.4, 24],
-    "cameraOffset": [-6, 25, 32],
+    "coords": [
+      22,
+      0.4,
+      24
+    ],
+    "cameraOffset": [
+      -6,
+      25,
+      32
+    ],
     "epicSubtitleZh": "M31.007 韋裡迪安恆星劇變：懷言者突襲極限戰士，毀滅風暴將奧特拉瑪與泰拉徹底隔離。",
     "loreZh": "懷言者在卡爾斯軌道背刺集結中的極限戰士並點燃恆星風暴，隨後在奧特拉瑪外圍召喚亞空間毀滅風暴，使基里曼的軍團無法及時馳援泰拉前線。",
     "beforeNoteZh": "事件前：奧特拉瑪作為帝國東方最穩固的黃金後勤樞紐。",
@@ -171,7 +551,60 @@
       "localFactionId": "chaos",
       "radius": 16,
       "weight": 1.45
-    }
+    },
+    "movements": [
+      {
+        "id": "mv-calth-wb",
+        "labelZh": "懷言者背叛突襲艦隊",
+        "factionId": "chaos",
+        "from": [
+          10,
+          -4
+        ],
+        "to": [
+          22,
+          24
+        ],
+        "arcHeight": 8,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-calth-um-regroup",
+        "labelZh": "極限戰士奧特拉瑪集結反擊",
+        "factionId": "imperium",
+        "from": [
+          28,
+          34
+        ],
+        "to": [
+          22,
+          24
+        ],
+        "arcHeight": 5,
+        "phase": "after",
+        "role": "defense",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-calth-ruinstorm",
+        "labelZh": "毀滅風暴艦隊阻斷航線",
+        "factionId": "chaos",
+        "from": [
+          22,
+          24
+        ],
+        "to": [
+          2,
+          12
+        ],
+        "arcHeight": 6.6,
+        "phase": "after",
+        "role": "assault",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-03-cadia-codex",
@@ -184,8 +617,16 @@
     "date": "M32.012",
     "sectorZh": "朦朧星域 // 卡迪亞門戶",
     "factionId": "imperium",
-    "coords": [-24, 0.4, -18],
-    "cameraOffset": [10, 44, 56],
+    "coords": [
+      -24,
+      0.4,
+      -18
+    ],
+    "cameraOffset": [
+      10,
+      44,
+      56
+    ],
     "epicSubtitleZh": "M32 大肅清完成：忠誠戰團將叛亂勢力壓回恐懼之眼，並於卡迪亞門戶築起萬年鋼鐵防線。",
     "loreZh": "羅伯特·基里曼頒布《阿斯塔特聖典》拆解軍團，隨即帶領忠誠戰團發動長達數世紀的大肅清，把混沌戰幫徹底驅趕回恐懼之眼內部，奠定未來一萬年的帝國軍事格局。",
     "beforeNoteZh": "事件前：恐懼之眼出口混亂未清，叛軍殘部仍在周邊星區劫掠。",
@@ -194,14 +635,71 @@
       "localFactionId": "chaos",
       "radius": 22,
       "weight": 1.55,
-      "seedMultipliers": { "6": 1.35 }
+      "seedMultipliers": {
+        "6": 1.35
+      }
     },
     "afterPreview": {
       "localFactionId": "imperium",
       "radius": 25,
       "weight": 1.65,
-      "seedMultipliers": { "6": 0.72 }
-    }
+      "seedMultipliers": {
+        "6": 0.72
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-cadia-codex-chaos",
+        "labelZh": "渾沌殘部試探卡迪亞門戶",
+        "factionId": "chaos",
+        "from": [
+          -28,
+          -22
+        ],
+        "to": [
+          -24,
+          -18
+        ],
+        "arcHeight": 3.8,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-cadia-codex-imp",
+        "labelZh": "帝國海軍卡迪亞要塞化增援",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          -24,
+          -18
+        ],
+        "arcHeight": 6.4,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-cadia-codex-retreat",
+        "labelZh": "叛軍被逐退回恐懼之眼深處",
+        "factionId": "chaos",
+        "from": [
+          -24,
+          -18
+        ],
+        "to": [
+          -32,
+          -26
+        ],
+        "arcHeight": 4,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-03-iron-cage",
@@ -214,8 +712,16 @@
     "date": "M31.021",
     "sectorZh": "東南星區 // 塞巴斯圖斯四號",
     "factionId": "chaos",
-    "coords": [6, 0.35, 18],
-    "cameraOffset": [3, 14, 19],
+    "coords": [
+      6,
+      0.35,
+      18
+    ],
+    "cameraOffset": [
+      3,
+      14,
+      19
+    ],
     "epicSubtitleZh": "M31.021 塞巴斯圖斯四號：佩圖拉博築起死亡迷宮，帝國之拳在血戰中接受《阿斯塔特聖典》的洗禮。",
     "loreZh": "拒絕拆解軍團的羅格·多恩率部直撲鋼鐵勇士的永恆堡壘陷阱，雙方爆發極端消耗戰，最終極限戰士支援解圍，促使所有軍團完成戰團化改制。",
     "beforeNoteZh": "事件前：鋼鐵勇士在塞巴斯圖斯建起多層反攻堡壘。",
@@ -229,7 +735,77 @@
       "localFactionId": "imperium",
       "radius": 13,
       "weight": 1.55
-    }
+    },
+    "movements": [
+      {
+        "id": "mv-ironcage-if",
+        "labelZh": "帝國之拳總攻突擊艦隊",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          6,
+          18
+        ],
+        "arcHeight": 6.8,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-ironcage-iw",
+        "labelZh": "鋼鐵勇士陷阱防線艦隊",
+        "factionId": "chaos",
+        "from": [
+          10,
+          -4
+        ],
+        "to": [
+          6,
+          18
+        ],
+        "arcHeight": 6,
+        "phase": "before",
+        "role": "defense",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-ironcage-relief",
+        "labelZh": "極限戰士解圍接應艦隊",
+        "factionId": "imperium",
+        "from": [
+          22,
+          24
+        ],
+        "to": [
+          6,
+          18
+        ],
+        "arcHeight": 5.2,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-ironcage-iw-retreat",
+        "labelZh": "鋼鐵勇士撤向恐懼之眼",
+        "factionId": "chaos",
+        "from": [
+          6,
+          18
+        ],
+        "to": [
+          -24,
+          -18
+        ],
+        "arcHeight": 8.6,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-03-caliban",
@@ -242,8 +818,16 @@
     "date": "M31.015",
     "sectorZh": "北境朦朧星域 // 卡利班星系",
     "factionId": "imperium",
-    "coords": [-12, 0.4, -30],
-    "cameraOffset": [5, 13, 18],
+    "coords": [
+      -12,
+      0.4,
+      -30
+    ],
+    "cameraOffset": [
+      5,
+      13,
+      18
+    ],
     "epicSubtitleZh": "M31.015 獅王歸鄉之殤：卡利班在內戰與亞空間風暴中崩解，殘骸化作巨石堡壘漂流銀河。",
     "loreZh": "萊恩·艾爾莊森凱旋返回母星卻遭盧瑟率領的叛離軍團迎頭痛擊。軌道轟炸與亞空間裂隙撕碎了卡利班，獅王沉睡於巨石深處，暗黑天使背負起萬年秘辛。",
     "beforeNoteZh": "事件前：卡利班由叛變的暗黑天使留守部隊暗中控制。",
@@ -257,7 +841,60 @@
       "localFactionId": "imperium",
       "radius": 13,
       "weight": 1.55
-    }
+    },
+    "movements": [
+      {
+        "id": "mv-caliban-da",
+        "labelZh": "暗黑天使原體返鄉審判艦隊",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          -12,
+          -30
+        ],
+        "arcHeight": 8,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-caliban-fallen",
+        "labelZh": "墮落天使分散遁入亞空間亂流",
+        "factionId": "chaos",
+        "from": [
+          -12,
+          -30
+        ],
+        "to": [
+          -32,
+          -24
+        ],
+        "arcHeight": 5.5,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-caliban-rock",
+        "labelZh": "巨石要塞重鑄巡航艦隊",
+        "factionId": "imperium",
+        "from": [
+          -12,
+          -30
+        ],
+        "to": [
+          -20,
+          -24
+        ],
+        "arcHeight": 4.2,
+        "phase": "after",
+        "role": "defense",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-04-macharius",
@@ -270,8 +907,16 @@
     "date": "M41.392–399",
     "sectorZh": "太平星域西疆 // 千星收復線",
     "factionId": "imperium",
-    "coords": [-42, 0.4, 14],
-    "cameraOffset": [16, 44, 56],
+    "coords": [
+      -42,
+      0.4,
+      14
+    ],
+    "cameraOffset": [
+      16,
+      44,
+      56
+    ],
     "epicSubtitleZh": "M41.392 七年征服千個世界：太陽領主馬卡里烏斯揮師銀河極西，再現大遠征般的黃金輝煌。",
     "loreZh": "在漫長的國教停滯與分裂時期後，戰爭領主馬卡里烏斯以天才戰略在七年間為帝國收復上千顆星球，直到部隊抵達天文星炬邊緣才被迫止步。",
     "beforeNoteZh": "事件前：太平星域外圍充斥叛亂總督、海盜與歐克獸人部落。",
@@ -280,14 +925,71 @@
       "localFactionId": "orks",
       "radius": 20,
       "weight": 1.45,
-      "seedMultipliers": { "1": 0.7 }
+      "seedMultipliers": {
+        "1": 0.7
+      }
     },
     "afterPreview": {
       "localFactionId": "imperium",
       "radius": 27,
       "weight": 1.75,
-      "seedMultipliers": { "1": 1.35 }
-    }
+      "seedMultipliers": {
+        "1": 1.35
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-macharius-orks",
+        "labelZh": "太平洋星域獸人劫掠艦隊",
+        "factionId": "orks",
+        "from": [
+          -38,
+          28
+        ],
+        "to": [
+          -42,
+          14
+        ],
+        "arcHeight": 4.8,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-macharius-imp",
+        "labelZh": "太陽領主馬卡里烏斯十字軍艦隊",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          -42,
+          14
+        ],
+        "arcHeight": 7.4,
+        "phase": "after",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-macharius-rout",
+        "labelZh": "潰敗獸人向星系邊陲潰散",
+        "factionId": "orks",
+        "from": [
+          -42,
+          14
+        ],
+        "to": [
+          -52,
+          26
+        ],
+        "arcHeight": 4.5,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-04-reign-of-blood",
@@ -300,8 +1002,16 @@
     "date": "M36.288",
     "sectorZh": "太陽星域 // 神聖泰拉",
     "factionId": "imperium",
-    "coords": [-15, 0.4, 3],
-    "cameraOffset": [5, 14, 19],
+    "coords": [
+      -15,
+      0.4,
+      3
+    ],
+    "cameraOffset": [
+      5,
+      14,
+      19
+    ],
     "epicSubtitleZh": "M36.288 范迪爾隕落：高領主的暴政於皇宮前終結，國教改革與戰鬥修女正式登上歷史舞台。",
     "loreZh": "戈格·范迪爾竊奪高領主與國教大權引發席捲銀河的內戰與亞空間風暴。賽巴斯蒂安·托爾聯合帝皇之新娘與機械神教推翻暴政，確立帝國後續五千年的內部體制。",
     "beforeNoteZh": "事件前：亞空間風暴與國教肅清令帝國核心內部動盪不安。",
@@ -315,7 +1025,60 @@
       "localFactionId": "imperium",
       "radius": 13,
       "weight": 1.75
-    }
+    },
+    "movements": [
+      {
+        "id": "mv-reign-chaos",
+        "labelZh": "范迪爾腐敗戒嚴封鎖艦隊",
+        "factionId": "chaos",
+        "from": [
+          6,
+          -6
+        ],
+        "to": [
+          -15,
+          3
+        ],
+        "arcHeight": 6.2,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-reign-lib",
+        "labelZh": "光明聯盟與星際戰士解放艦隊",
+        "factionId": "imperium",
+        "from": [
+          22,
+          24
+        ],
+        "to": [
+          -15,
+          3
+        ],
+        "arcHeight": 8.2,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-reign-guard",
+        "labelZh": "泰拉王座重整忠誠守備艦隊",
+        "factionId": "imperium",
+        "from": [
+          -30,
+          8
+        ],
+        "to": [
+          -15,
+          3
+        ],
+        "arcHeight": 5,
+        "phase": "after",
+        "role": "defense",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-04-tau-contact",
@@ -328,8 +1091,16 @@
     "date": "M41.742",
     "sectorZh": "東部邊疆 // 達摩克利斯灣",
     "factionId": "tau",
-    "coords": [46, 0.4, 22],
-    "cameraOffset": [-10, 22, 28],
+    "coords": [
+      46,
+      0.4,
+      22
+    ],
+    "cameraOffset": [
+      -10,
+      22,
+      28
+    ],
     "epicSubtitleZh": "M41 東部邊疆：年輕的鈦帝國憑藉先進脈衝科技跨越星海，與龐大的帝國邊軍正面交鋒。",
     "loreZh": "曾被視為石器時代異形的鈦族在短短六千年內飛躍至星際時代，建立上善之道球域並吸納帝國邊境世界，迫使帝國發動達摩克利斯遠征。",
     "beforeNoteZh": "事件前：達摩克利斯灣多為帝國偏遠農業與貿易星區。",
@@ -338,14 +1109,88 @@
       "localFactionId": "imperium",
       "radius": 15,
       "weight": 1.25,
-      "seedMultipliers": { "25": 0.25 }
+      "seedMultipliers": {
+        "25": 0.25
+      }
     },
     "afterPreview": {
       "localFactionId": "tau",
       "radius": 18,
       "weight": 1.55,
-      "seedMultipliers": { "25": 1.35 }
-    }
+      "seedMultipliers": {
+        "25": 1.35
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-tau-contact-imp",
+        "labelZh": "達摩克利斯灣帝國先遣艦隊",
+        "factionId": "imperium",
+        "from": [
+          26,
+          20
+        ],
+        "to": [
+          46,
+          22
+        ],
+        "arcHeight": 5.8,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-tau-contact-def",
+        "labelZh": "鈦帝國第一球域防禦艦隊",
+        "factionId": "tau",
+        "from": [
+          52,
+          24
+        ],
+        "to": [
+          46,
+          22
+        ],
+        "arcHeight": 3.6,
+        "phase": "before",
+        "role": "defense",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-tau-contact-exp",
+        "labelZh": "鈦帝國上善之道第二階段擴張",
+        "factionId": "tau",
+        "from": [
+          46,
+          22
+        ],
+        "to": [
+          36,
+          22
+        ],
+        "arcHeight": 4.2,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-tau-contact-pull",
+        "labelZh": "帝國遠征艦隊戰術後撤",
+        "factionId": "imperium",
+        "from": [
+          46,
+          22
+        ],
+        "to": [
+          26,
+          20
+        ],
+        "arcHeight": 5.4,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-05-macragge",
@@ -358,8 +1203,16 @@
     "date": "M41.745",
     "sectorZh": "極限星域 // 奧特拉瑪首府",
     "factionId": "tyranids",
-    "coords": [24, 0.4, 22],
-    "cameraOffset": [-8, 25, 32],
+    "coords": [
+      24,
+      0.4,
+      22
+    ],
+    "cameraOffset": [
+      -8,
+      25,
+      32
+    ],
     "epicSubtitleZh": "M41.745 蟲巢艦隊貝希摩斯逼近：極限戰士第一連全員殉道於極地要塞，以血肉阻斷銀河外巨獸。",
     "loreZh": "人類首次正面遭遇來自銀河系外的泰倫蟲族主力艦隊「貝希摩斯」。馬爾涅烏斯·卡爾加與極限戰士付出毀滅性代價，以帝皇級戰艦「多米納斯·阿斯特拉」自爆驅散蟲潮。",
     "beforeNoteZh": "事件前：奧特拉瑪星區仍處於帝國平靜安穩的黃金治理下。",
@@ -368,14 +1221,88 @@
       "localFactionId": "imperium",
       "radius": 17,
       "weight": 1.55,
-      "seedMultipliers": { "22": 0.45 }
+      "seedMultipliers": {
+        "22": 0.45
+      }
     },
     "afterPreview": {
       "localFactionId": "tyranids",
       "radius": 20,
       "weight": 1.68,
-      "seedMultipliers": { "22": 1.3 }
-    }
+      "seedMultipliers": {
+        "22": 1.3
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-macragge-tyr",
+        "labelZh": "貝希摩斯蟲巢東部主力觸鬚群",
+        "factionId": "tyranids",
+        "from": [
+          50,
+          14
+        ],
+        "to": [
+          24,
+          22
+        ],
+        "arcHeight": 7,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-macragge-um",
+        "labelZh": "極限戰士極地軌道攔截艦隊",
+        "factionId": "imperium",
+        "from": [
+          12,
+          20
+        ],
+        "to": [
+          24,
+          22
+        ],
+        "arcHeight": 4.6,
+        "phase": "before",
+        "role": "defense",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-macragge-relief",
+        "labelZh": "暴風星域戰鬥艦隊多米努斯馳援",
+        "factionId": "imperium",
+        "from": [
+          -12,
+          32
+        ],
+        "to": [
+          24,
+          22
+        ],
+        "arcHeight": 8.5,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-macragge-splinter",
+        "labelZh": "殘餘生物艦隊四散滲透",
+        "factionId": "tyranids",
+        "from": [
+          24,
+          22
+        ],
+        "to": [
+          38,
+          32
+        ],
+        "arcHeight": 5,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-05-iyanden",
@@ -388,8 +1315,16 @@
     "date": "M41.992",
     "sectorZh": "東南邊疆 // 伊揚登航道",
     "factionId": "tyranids",
-    "coords": [32, 0.4, 34],
-    "cameraOffset": [-5, 14, 19],
+    "coords": [
+      32,
+      0.4,
+      34
+    ],
+    "cameraOffset": [
+      -5,
+      14,
+      19
+    ],
     "epicSubtitleZh": "M41.992 克拉肯蟲巢噬咬方舟：往昔繁盛的伊揚登靈族被迫喚醒冥魂軍團，才免於滅族絕境。",
     "loreZh": "蟲巢艦隊克拉肯突破伊揚登外圍艦隊並登陸方舟核心。在亞利爾海盜艦隊馳援與大量冥魂構造體覺醒後才艱難保住方舟，但方舟八成靈族已淪為亡靈戰士。",
     "beforeNoteZh": "事件前：伊揚登方舟世界保有龐大的活體靈族星際艦隊。",
@@ -398,14 +1333,88 @@
       "localFactionId": "aeldari",
       "radius": 11,
       "weight": 1.45,
-      "seedMultipliers": { "23": 0.5 }
+      "seedMultipliers": {
+        "23": 0.5
+      }
     },
     "afterPreview": {
       "localFactionId": "tyranids",
       "radius": 13,
       "weight": 1.55,
-      "seedMultipliers": { "23": 1.35 }
-    }
+      "seedMultipliers": {
+        "23": 1.35
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-iyanden-kraken",
+        "labelZh": "克拉肯蟲巢雙翼合圍大軍",
+        "factionId": "tyranids",
+        "from": [
+          46,
+          36
+        ],
+        "to": [
+          32,
+          34
+        ],
+        "arcHeight": 5.2,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-iyanden-eldar",
+        "labelZh": "伊揚登方舟靈骨護衛艦隊",
+        "factionId": "aeldari",
+        "from": [
+          22,
+          38
+        ],
+        "to": [
+          32,
+          34
+        ],
+        "arcHeight": 4.4,
+        "phase": "before",
+        "role": "defense",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-iyanden-yriel",
+        "labelZh": "伊利爾親王海盜艦隊解圍突擊",
+        "factionId": "aeldari",
+        "from": [
+          44,
+          42
+        ],
+        "to": [
+          32,
+          34
+        ],
+        "arcHeight": 4.8,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-iyanden-split",
+        "labelZh": "克拉肯殘餘觸鬚裂解南竄",
+        "factionId": "tyranids",
+        "from": [
+          32,
+          34
+        ],
+        "to": [
+          18,
+          42
+        ],
+        "arcHeight": 4.8,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-05-ichor-tendril",
@@ -418,8 +1427,16 @@
     "date": "M41.741–950",
     "sectorZh": "極限星域外緣 // 提蘭星區",
     "factionId": "tyranids",
-    "coords": [50, 0.4, 14],
-    "cameraOffset": [-18, 46, 58],
+    "coords": [
+      50,
+      0.4,
+      14
+    ],
+    "cameraOffset": [
+      -18,
+      46,
+      58
+    ],
     "epicSubtitleZh": "M41.741 提蘭星陷入死寂：來自銀河系外深空的亞空間陰影切斷通訊，蟲族先鋒吞噬邊防。",
     "loreZh": "機械神教探測站提蘭成為人類歷史首個遭泰倫蟲族吞噬生物質的紀錄世界，其臨終資料倉揭開了無數蟲巢艦隊正自銀河邊緣湧入的事實。",
     "beforeNoteZh": "事件前：東部邊疆外緣航道仍維持帝國探索艦隊通訊。",
@@ -433,7 +1450,60 @@
       "localFactionId": "tyranids",
       "radius": 28,
       "weight": 1.75
-    }
+    },
+    "movements": [
+      {
+        "id": "mv-ichor-entry",
+        "labelZh": "銀河北東外緣蟲巢先遣浪潮",
+        "factionId": "tyranids",
+        "from": [
+          62,
+          16
+        ],
+        "to": [
+          50,
+          14
+        ],
+        "arcHeight": 4.6,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-ichor-fan",
+        "labelZh": "生物母艦群向東部星區擴散",
+        "factionId": "tyranids",
+        "from": [
+          50,
+          14
+        ],
+        "to": [
+          38,
+          12
+        ],
+        "arcHeight": 4.5,
+        "phase": "after",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-ichor-evac",
+        "labelZh": "帝國邊疆防禦艦隊收縮後撤",
+        "factionId": "imperium",
+        "from": [
+          50,
+          14
+        ],
+        "to": [
+          34,
+          18
+        ],
+        "arcHeight": 4.8,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-05-gothic-war",
@@ -446,8 +1516,16 @@
     "date": "M41.139–160",
     "sectorZh": "朦朧星域 // 哥特星區",
     "factionId": "chaos",
-    "coords": [-36, 0.4, -14],
-    "cameraOffset": [12, 42, 54],
+    "coords": [
+      -36,
+      0.4,
+      -14
+    ],
+    "cameraOffset": [
+      12,
+      42,
+      54
+    ],
     "epicSubtitleZh": "M41.139 黑石要塞現世：阿巴頓奪取古代滅星巨艦並席捲哥特星區，帝國海軍血戰二十載方得止血。",
     "loreZh": "掠奪者阿巴頓於第十二次黑暗遠征期間甦醒多座上古黑石要塞，在毀滅奧里烏斯恆星系後橫掃哥特星區，直至帝國海軍上將雷文斯堡聯合靈族海盜艦隊將其擊退。",
     "beforeNoteZh": "事件前：哥特星區長期為帝國海軍駐防重鎮，艦隊航道穩固。",
@@ -456,14 +1534,88 @@
       "localFactionId": "imperium",
       "radius": 18,
       "weight": 1.35,
-      "seedMultipliers": { "6": 0.75 }
+      "seedMultipliers": {
+        "6": 0.75
+      }
     },
     "afterPreview": {
       "localFactionId": "chaos",
       "radius": 22,
       "weight": 1.7,
-      "seedMultipliers": { "6": 1.3 }
-    }
+      "seedMultipliers": {
+        "6": 1.3
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-gothic-chaos",
+        "labelZh": "阿巴頓第十二次黑暗遠征「滅星者」",
+        "factionId": "chaos",
+        "from": [
+          -28,
+          -22
+        ],
+        "to": [
+          -36,
+          -14
+        ],
+        "arcHeight": 4.6,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-gothic-navy",
+        "labelZh": "歌德戰鬥艦隊絕死防線",
+        "factionId": "imperium",
+        "from": [
+          -30,
+          2
+        ],
+        "to": [
+          -36,
+          -14
+        ],
+        "arcHeight": 5.2,
+        "phase": "before",
+        "role": "defense",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-gothic-aeldari",
+        "labelZh": "靈族方舟聯軍側翼阻擊黑石要塞",
+        "factionId": "aeldari",
+        "from": [
+          -46,
+          -8
+        ],
+        "to": [
+          -36,
+          -14
+        ],
+        "arcHeight": 4.4,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-gothic-retreat",
+        "labelZh": "奪取黑石要塞後渾沌艦隊撤出",
+        "factionId": "chaos",
+        "from": [
+          -36,
+          -14
+        ],
+        "to": [
+          -28,
+          -22
+        ],
+        "arcHeight": 4.8,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-05-armageddon",
@@ -476,8 +1628,16 @@
     "date": "M41.998",
     "sectorZh": "太陽星域邊緣 // 阿米吉多頓星系",
     "factionId": "orks",
-    "coords": [-5, 0.4, 9],
-    "cameraOffset": [4, 14, 19],
+    "coords": [
+      -5,
+      0.4,
+      9
+    ],
+    "cameraOffset": [
+      4,
+      14,
+      19
+    ],
     "epicSubtitleZh": "M41.998 史上最大獸人遠征：加茲庫爾率領數百萬艘廢鐵艦船猛撲鑄造巢都，亞歷克與黑色聖堂死守不退。",
     "loreZh": "大戰將加茲庫爾·斯拉卡捲土重來，動員空前規模的綠皮 Waaagh! 圍攻帝國最重要工業巢都阿米吉多頓。數十支阿斯塔特戰團與百萬星界軍在此陷入無盡絞肉戰。",
     "beforeNoteZh": "事件前：阿米吉多頓作為太陽星域周邊最繁忙的帝國裝甲生產基地。",
@@ -491,7 +1651,77 @@
       "localFactionId": "orks",
       "radius": 14,
       "weight": 1.7
-    }
+    },
+    "movements": [
+      {
+        "id": "mv-arma-orks",
+        "labelZh": "加茲庫爾大Waaagh!廢鐵與武裝小行星群",
+        "factionId": "orks",
+        "from": [
+          16,
+          12
+        ],
+        "to": [
+          -5,
+          9
+        ],
+        "arcHeight": 6.2,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-arma-imp",
+        "labelZh": "帝國海軍與星際戰士近衛增援",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          -5,
+          9
+        ],
+        "arcHeight": 4.4,
+        "phase": "before",
+        "role": "defense",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-arma-bt",
+        "labelZh": "黑色聖堂追擊艦隊馳援戰區",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          -5,
+          9
+        ],
+        "arcHeight": 4.6,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-arma-waaagh",
+        "labelZh": "加茲庫爾轉往奧克塔里烏斯集結",
+        "factionId": "orks",
+        "from": [
+          -5,
+          9
+        ],
+        "to": [
+          18,
+          6
+        ],
+        "arcHeight": 6.4,
+        "phase": "after",
+        "role": "assault",
+        "fleetCount": 2
+      }
+    ]
   },
   {
     "id": "ev-05-octarius",
@@ -504,8 +1734,16 @@
     "date": "M41.998+",
     "sectorZh": "極限星域北緣 // 奧克塔里烏斯帝國",
     "factionId": "orks",
-    "coords": [34, 0.4, 4],
-    "cameraOffset": [-10, 44, 56],
+    "coords": [
+      34,
+      0.4,
+      4
+    ],
+    "cameraOffset": [
+      -10,
+      44,
+      56
+    ],
     "epicSubtitleZh": "M41 審判庭的豪賭失控：利維坦蟲巢被引入獸人帝國，兩大天災在互噬中進化為前所未見的怪物。",
     "loreZh": "為減輕蟲巢艦隊對帝國核心的壓力，審判官克里普特曼刻意將利維坦觸鬚引向龐大的奧克塔里烏斯獸人帝國，結果反而催生出極度巨型化的超級獸人與高階蟲群。",
     "beforeNoteZh": "事件前：奧克塔里烏斯僅為盤踞東方的普通綠皮割據區域。",
@@ -514,14 +1752,71 @@
       "localFactionId": "orks",
       "radius": 19,
       "weight": 1.45,
-      "seedMultipliers": { "11": 1.0 }
+      "seedMultipliers": {
+        "11": 1
+      }
     },
     "afterPreview": {
       "localFactionId": "tyranids",
       "radius": 24,
       "weight": 1.75,
-      "seedMultipliers": { "11": 1.25 }
-    }
+      "seedMultipliers": {
+        "11": 1.25
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-oct-orks",
+        "labelZh": "奧克塔里烏斯大酋長獸人狂潮",
+        "factionId": "orks",
+        "from": [
+          16,
+          4
+        ],
+        "to": [
+          34,
+          4
+        ],
+        "arcHeight": 5.4,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-oct-tyr",
+        "labelZh": "利維坦蟲巢「血肉磨坊」突入艦群",
+        "factionId": "tyranids",
+        "from": [
+          52,
+          8
+        ],
+        "to": [
+          34,
+          4
+        ],
+        "arcHeight": 5.6,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-oct-apex",
+        "labelZh": "吞噬巨量生物質後的蟲群西進",
+        "factionId": "tyranids",
+        "from": [
+          34,
+          4
+        ],
+        "to": [
+          20,
+          4
+        ],
+        "arcHeight": 5.2,
+        "phase": "after",
+        "role": "assault",
+        "fleetCount": 2
+      }
+    ]
   },
   {
     "id": "ev-06-sautekh",
@@ -534,8 +1829,16 @@
     "date": "M41.900",
     "sectorZh": "極限星域東北 // 曼德拉哥拉星系",
     "factionId": "necrons",
-    "coords": [38, 0.4, -26],
-    "cameraOffset": [-14, 48, 60],
+    "coords": [
+      38,
+      0.4,
+      -26
+    ],
+    "cameraOffset": [
+      -14,
+      48,
+      60
+    ],
     "epicSubtitleZh": "M41.900 曼德拉哥拉重燃翠綠光輝：風暴領主伊莫特克統一百座墓穴世界，宣告古聖宿敵歸來。",
     "loreZh": "沉睡六千萬年的太空死靈王朝相繼甦醒，其中戰略天才伊莫特克自曼德拉哥拉建立起橫跨東北星區的索泰克王朝，直接壓縮帝國與獸人在東疆的勢力。",
     "beforeNoteZh": "事件前：曼德拉哥拉表面荒蕪死寂，帝國長期忽略其地下遺蹟。",
@@ -544,14 +1847,71 @@
       "localFactionId": "imperium",
       "radius": 20,
       "weight": 1.2,
-      "seedMultipliers": { "18": 0.2 }
+      "seedMultipliers": {
+        "18": 0.2
+      }
     },
     "afterPreview": {
       "localFactionId": "necrons",
       "radius": 28,
       "weight": 1.85,
-      "seedMultipliers": { "18": 1.45 }
-    }
+      "seedMultipliers": {
+        "18": 1.45
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-sautekh-wake",
+        "labelZh": "索泰克王朝墓穴鐮刀艦隊集結",
+        "factionId": "necrons",
+        "from": [
+          46,
+          -32
+        ],
+        "to": [
+          38,
+          -26
+        ],
+        "arcHeight": 4.2,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-sautekh-push",
+        "labelZh": "風暴領主伊莫泰克征服艦隊",
+        "factionId": "necrons",
+        "from": [
+          38,
+          -26
+        ],
+        "to": [
+          24,
+          -22
+        ],
+        "arcHeight": 5,
+        "phase": "after",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-sautekh-retreat",
+        "labelZh": "東部星區人類防線緊急撤離",
+        "factionId": "imperium",
+        "from": [
+          38,
+          -26
+        ],
+        "to": [
+          20,
+          -24
+        ],
+        "arcHeight": 5.2,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-06-damnos",
@@ -564,8 +1924,16 @@
     "date": "M41.974",
     "sectorZh": "極限星域 // 達姆諾斯冰原",
     "factionId": "necrons",
-    "coords": [18, 0.4, 12],
-    "cameraOffset": [-4, 14, 19],
+    "coords": [
+      18,
+      0.4,
+      12
+    ],
+    "cameraOffset": [
+      -4,
+      14,
+      19
+    ],
     "epicSubtitleZh": "M41.974 帝國腹地冰層碎裂：方尖碑自巢都地底破土升空，證明死靈墓穴早已遍布人類疆土之下。",
     "loreZh": "位於奧特拉瑪航道旁的帝國採礦世界達姆諾斯突然遭到地底甦醒的死靈軍團全面屠戮，連極限戰士第二連亦險些全滅撤離。",
     "beforeNoteZh": "事件前：達姆諾斯屬於帝國腹地穩固的工業補給點。",
@@ -574,14 +1942,71 @@
       "localFactionId": "imperium",
       "radius": 11,
       "weight": 1.35,
-      "seedMultipliers": { "19": 0.25 }
+      "seedMultipliers": {
+        "19": 0.25
+      }
     },
     "afterPreview": {
       "localFactionId": "necrons",
       "radius": 13,
       "weight": 1.6,
-      "seedMultipliers": { "19": 1.4 }
-    }
+      "seedMultipliers": {
+        "19": 1.4
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-damnos-necrons",
+        "labelZh": "不死死靈墓穴軍團甦醒突襲",
+        "factionId": "necrons",
+        "from": [
+          26,
+          8
+        ],
+        "to": [
+          18,
+          12
+        ],
+        "arcHeight": 3.8,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-damnos-expand",
+        "labelZh": "高斯防線切斷奧特拉瑪航道",
+        "factionId": "necrons",
+        "from": [
+          18,
+          12
+        ],
+        "to": [
+          8,
+          14
+        ],
+        "arcHeight": 4,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-damnos-evac",
+        "labelZh": "極限戰士掩護平民軌道撤離",
+        "factionId": "imperium",
+        "from": [
+          18,
+          12
+        ],
+        "to": [
+          22,
+          24
+        ],
+        "arcHeight": 4.5,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-06-pariah",
@@ -594,8 +2019,16 @@
     "date": "M41.955",
     "sectorZh": "暴風與太陽邊緣 // 靜默星區",
     "factionId": "necrons",
-    "coords": [-24, 0.4, 18],
-    "cameraOffset": [8, 24, 31],
+    "coords": [
+      -24,
+      0.4,
+      18
+    ],
+    "cameraOffset": [
+      8,
+      24,
+      31
+    ],
     "epicSubtitleZh": "M41.955 黑石巨構吸乾靈魂：死靈在人類星區展開反亞空間實驗，令恆星與心靈一同陷入死寂。",
     "loreZh": "寂靜王塞勒克派遣密探在帝國南方星區暗中佈設黑石方尖碑陣列，測試壓制亞空間裂隙與生靈意識的寂靜力場，令該星區陷入詭異靜滯。",
     "beforeNoteZh": "事件前：泰拉南側航線保持正常的帝國殖民貿易往來。",
@@ -604,14 +2037,71 @@
       "localFactionId": "imperium",
       "radius": 16,
       "weight": 1.35,
-      "seedMultipliers": { "20": 0.2 }
+      "seedMultipliers": {
+        "20": 0.2
+      }
     },
     "afterPreview": {
       "localFactionId": "necrons",
       "radius": 19,
       "weight": 1.55,
-      "seedMultipliers": { "20": 1.35 }
-    }
+      "seedMultipliers": {
+        "20": 1.35
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-pariah-deploy",
+        "labelZh": "死靈黑石方尖碑靜默部署艦隊",
+        "factionId": "necrons",
+        "from": [
+          -32,
+          24
+        ],
+        "to": [
+          -24,
+          18
+        ],
+        "arcHeight": 4.2,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-pariah-probe",
+        "labelZh": "太陽星域邊陲偵察打擊編隊",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          -24,
+          18
+        ],
+        "arcHeight": 5.2,
+        "phase": "before",
+        "role": "defense",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-pariah-cordon",
+        "labelZh": "靜默星區封鎖邊界擴張",
+        "factionId": "necrons",
+        "from": [
+          -24,
+          18
+        ],
+        "to": [
+          -14,
+          22
+        ],
+        "arcHeight": 4,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-06-silent-king",
@@ -624,8 +2114,16 @@
     "date": "M41.744–990",
     "sectorZh": "銀河系外緣歸返 // 諸王朝動員",
     "factionId": "necrons",
-    "coords": [44, 0.45, -14],
-    "cameraOffset": [-6, 72, 98],
+    "coords": [
+      44,
+      0.45,
+      -14
+    ],
+    "cameraOffset": [
+      -6,
+      72,
+      98
+    ],
     "epicSubtitleZh": "M41 放逐六千萬年的主宰返航：塞勒克在銀河邊緣目睹泰倫蟲潮後，決定強制統一全銀河死靈王朝。",
     "loreZh": "曾打碎星神、放逐自我於銀河之外深空的最後寂靜王塞勒克，因見識到足以吞噬全銀河生物質的泰倫蟲族而提前折返，暗中以黑石技術重塑王朝秩序並反制蟲潮與亞空間。",
     "beforeNoteZh": "事件前：甦醒中的死靈王朝各自為政，尚未形成全球性戰略整合。",
@@ -634,14 +2132,74 @@
       "localFactionId": "imperium",
       "radius": 20,
       "weight": 1.25,
-      "seedMultipliers": { "18": 0.4, "19": 0.35 }
+      "seedMultipliers": {
+        "18": 0.4,
+        "19": 0.35
+      }
     },
     "afterPreview": {
       "localFactionId": "necrons",
       "radius": 29,
       "weight": 1.85,
-      "seedMultipliers": { "18": 1.4, "19": 1.45, "21": 1.35 }
-    }
+      "seedMultipliers": {
+        "18": 1.4,
+        "19": 1.45,
+        "21": 1.35
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-silent-return",
+        "labelZh": "寂靜王塞勒克星際虛空凱旋艦隊",
+        "factionId": "necrons",
+        "from": [
+          60,
+          -16
+        ],
+        "to": [
+          44,
+          -14
+        ],
+        "arcHeight": 5.5,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-silent-dynasty",
+        "labelZh": "各甦醒王朝響應三聖議會匯流",
+        "factionId": "necrons",
+        "from": [
+          38,
+          -26
+        ],
+        "to": [
+          44,
+          -14
+        ],
+        "arcHeight": 4.6,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-silent-pullback",
+        "labelZh": "東部星域前哨艦隊被迫西撤",
+        "factionId": "imperium",
+        "from": [
+          44,
+          -14
+        ],
+        "to": [
+          26,
+          -12
+        ],
+        "arcHeight": 5.4,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-06-world-engine",
@@ -654,8 +2212,16 @@
     "date": "M41.926",
     "sectorZh": "極限星域 // 博爾薩利斯星區",
     "factionId": "necrons",
-    "coords": [28, 0.4, -10],
-    "cameraOffset": [-5, 15, 20],
+    "coords": [
+      28,
+      0.4,
+      -10
+    ],
+    "cameraOffset": [
+      -5,
+      15,
+      20
+    ],
     "epicSubtitleZh": "M41.926 星界騎士全員殉道：一整個星際戰士戰團衝撞行星級死靈要塞，以全團覆滅換取帝國勝利。",
     "loreZh": "死靈行星戰艦「世界引擎」憑藉無敵能量護盾一路碾碎帝國艦隊與殖民星。最終星界騎士戰團駕駛戰列駁船「狂風號」強行撞破護盾並全團殉道於核心，方使其徹底毀滅。",
     "beforeNoteZh": "事件前：世界引擎在博爾薩利斯星區無堅不摧，電青光束橫掃數星系。",
@@ -669,7 +2235,60 @@
       "localFactionId": "imperium",
       "radius": 14,
       "weight": 1.5
-    }
+    },
+    "movements": [
+      {
+        "id": "mv-worldengine-core",
+        "labelZh": "波西斯「世界引擎」死神星艦行軍",
+        "factionId": "necrons",
+        "from": [
+          38,
+          -26
+        ],
+        "to": [
+          28,
+          -10
+        ],
+        "arcHeight": 5.8,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-worldengine-blockade",
+        "labelZh": "帝國十五戰團聯合艦隊死戰阻擊",
+        "factionId": "imperium",
+        "from": [
+          16,
+          -6
+        ],
+        "to": [
+          28,
+          -10
+        ],
+        "arcHeight": 4.8,
+        "phase": "before",
+        "role": "defense",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-worldengine-knights",
+        "labelZh": "星界騎士「暴風號」決死撞擊艦隊",
+        "factionId": "imperium",
+        "from": [
+          16,
+          -6
+        ],
+        "to": [
+          28,
+          -10
+        ],
+        "arcHeight": 5,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 2
+      }
+    ]
   },
   {
     "id": "ev-06-mu-gulath",
@@ -682,8 +2301,16 @@
     "date": "M41.997",
     "sectorZh": "東部邊疆 // 穆古拉灣星域",
     "factionId": "tau",
-    "coords": [42, 0.4, 24],
-    "cameraOffset": [-9, 23, 29],
+    "coords": [
+      42,
+      0.4,
+      24
+    ],
+    "cameraOffset": [
+      -9,
+      23,
+      29
+    ],
     "epicSubtitleZh": "M41.997 影陽指揮官發動第三球域擴張：白瓷裝甲軍團奪取巢都阿格雷蘭，帝國以焦土焚海反制。",
     "loreZh": "鈦帝國在影陽指揮官帶領下跨越達摩克利斯灣奪取重要帝國巢都世界。激戰過後帝國撤軍前點燃巨型燃燒彈藥將整個達摩克利斯灣化為燃燒火牆，暫時阻斷雙方接觸。",
     "beforeNoteZh": "事件前：阿格雷蘭巢都仍懸掛帝國雙頭鷹旗幟。",
@@ -692,14 +2319,88 @@
       "localFactionId": "imperium",
       "radius": 16,
       "weight": 1.35,
-      "seedMultipliers": { "25": 0.65 }
+      "seedMultipliers": {
+        "25": 0.65
+      }
     },
     "afterPreview": {
       "localFactionId": "tau",
       "radius": 20,
       "weight": 1.75,
-      "seedMultipliers": { "25": 1.4 }
-    }
+      "seedMultipliers": {
+        "25": 1.4
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-mugulath-tau",
+        "labelZh": "鈦帝國第三球域擴張遠征艦隊",
+        "factionId": "tau",
+        "from": [
+          50,
+          22
+        ],
+        "to": [
+          42,
+          24
+        ],
+        "arcHeight": 3.6,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-mugulath-imp",
+        "labelZh": "帝國達摩克利斯灣攔截主力",
+        "factionId": "imperium",
+        "from": [
+          24,
+          22
+        ],
+        "to": [
+          42,
+          24
+        ],
+        "arcHeight": 5.6,
+        "phase": "before",
+        "role": "defense",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-mugulath-hold",
+        "labelZh": "水氏族與火氏族鞏固海灣防線",
+        "factionId": "tau",
+        "from": [
+          46,
+          22
+        ],
+        "to": [
+          42,
+          24
+        ],
+        "arcHeight": 3.4,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-mugulath-retreat",
+        "labelZh": "帝國殘部向極限星域後撤",
+        "factionId": "imperium",
+        "from": [
+          42,
+          24
+        ],
+        "to": [
+          24,
+          22
+        ],
+        "arcHeight": 5.6,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-07-cadia",
@@ -712,8 +2413,16 @@
     "date": "M41.999",
     "sectorZh": "朦朧星域 // 卡迪亞門戶",
     "factionId": "chaos",
-    "coords": [-26, 1.45, -21],
-    "cameraOffset": [7, 15, 21],
+    "coords": [
+      -26,
+      1.45,
+      -21
+    ],
+    "cameraOffset": [
+      7,
+      15,
+      21
+    ],
     "epicSubtitleZh": "M41.999 星球在守軍之前碎裂：阿巴頓以黑石要塞撞毀卡迪亞，萬年防線崩塌，大裂隙就此張開。",
     "loreZh": "經歷十三次黑暗遠征，掠奪者阿巴頓終於在卡迪亞戰役犧牲「帝皇之誓」黑石要塞砸碎行星核心晶塔。卡迪亞化為碎石，恐懼之眼的亞空間狂潮再無束縛。",
     "beforeNoteZh": "事件前：卡迪亞晶塔勉力鎮壓恐懼之眼邊界，混沌尚未貫穿銀河。",
@@ -722,14 +2431,107 @@
       "localFactionId": "imperium",
       "radius": 12,
       "weight": 1.35,
-      "seedMultipliers": { "6": 0.75, "9": 0.5 }
+      "seedMultipliers": {
+        "6": 0.75,
+        "9": 0.5
+      }
     },
     "afterPreview": {
       "localFactionId": "chaos",
       "radius": 16,
       "weight": 1.9,
-      "seedMultipliers": { "6": 1.4, "9": 1.35 }
-    }
+      "seedMultipliers": {
+        "6": 1.4,
+        "9": 1.35
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-cadia-abaddon",
+        "labelZh": "阿巴頓第十三次黑暗遠征大艦隊",
+        "factionId": "chaos",
+        "from": [
+          -34,
+          -26
+        ],
+        "to": [
+          -26,
+          -21
+        ],
+        "arcHeight": 4.4,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-cadia-phalanx",
+        "labelZh": "帝國海軍與「山陣號」鐵衛艦隊",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          -26,
+          -21
+        ],
+        "arcHeight": 7.4,
+        "phase": "before",
+        "role": "defense",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-cadia-eldar",
+        "labelZh": "靈族網道秘密馳援編隊",
+        "factionId": "aeldari",
+        "from": [
+          -42,
+          -10
+        ],
+        "to": [
+          -26,
+          -21
+        ],
+        "arcHeight": 5,
+        "phase": "before",
+        "role": "reinforce",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-cadia-spill",
+        "labelZh": "毀滅浪潮衝破卡迪亞門戶南湧",
+        "factionId": "chaos",
+        "from": [
+          -26,
+          -21
+        ],
+        "to": [
+          -14,
+          -12
+        ],
+        "arcHeight": 5.2,
+        "phase": "after",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-cadia-evac",
+        "labelZh": "卡迪亞倖存艦隊護送撤往太陽星域",
+        "factionId": "imperium",
+        "from": [
+          -26,
+          -21
+        ],
+        "to": [
+          -15,
+          3
+        ],
+        "arcHeight": 7.4,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-07-great-rift",
@@ -742,8 +2544,16 @@
     "date": "M41.999",
     "sectorZh": "銀河中央貫通帶 // 大漩渦軸線",
     "factionId": "chaos",
-    "coords": [6, 0.5, -10],
-    "cameraOffset": [0, 76, 102],
+    "coords": [
+      6,
+      0.5,
+      -10
+    ],
+    "cameraOffset": [
+      0,
+      76,
+      102
+    ],
     "epicSubtitleZh": "M41.999 血色長夜降臨：Cicatrix Maledictum 橫貫全銀河，北半帝國暗面徹底失去星炬庇護。",
     "loreZh": "卡迪亞晶塔連鎖崩潰使恐懼之眼與大漩渦乃至銀河東緣全面連通，撕出一道跨越十萬光年的紫紅亞空間裂隙，將人類帝國劈為聖域與暗面兩半。",
     "beforeNoteZh": "事件前：帝國尚能透過中央星區維繫南北星炬導航。",
@@ -752,14 +2562,89 @@
       "localFactionId": "imperium",
       "radius": 26,
       "weight": 1.4,
-      "seedMultipliers": { "7": 0.7 }
+      "seedMultipliers": {
+        "7": 0.7
+      }
     },
     "afterPreview": {
       "localFactionId": "chaos",
       "radius": 34,
       "weight": 1.85,
-      "seedMultipliers": { "7": 1.45, "10": 1.35 }
-    }
+      "seedMultipliers": {
+        "7": 1.45,
+        "10": 1.35
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-rift-eye",
+        "labelZh": "恐懼之眼亞空間惡魔狂潮",
+        "factionId": "chaos",
+        "from": [
+          -26,
+          -21
+        ],
+        "to": [
+          6,
+          -10
+        ],
+        "arcHeight": 8.6,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-rift-mael",
+        "labelZh": "大漩渦毀滅風暴合流艦隊",
+        "factionId": "chaos",
+        "from": [
+          14,
+          -4
+        ],
+        "to": [
+          6,
+          -10
+        ],
+        "arcHeight": 4.2,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-rift-surge",
+        "labelZh": "大裂隙沿線叛亂艦隊席捲東方",
+        "factionId": "chaos",
+        "from": [
+          6,
+          -10
+        ],
+        "to": [
+          24,
+          -4
+        ],
+        "arcHeight": 5.6,
+        "phase": "after",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-rift-sanctus",
+        "labelZh": "聖域星區緊急封鎖守備線",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          4,
+          -4
+        ],
+        "arcHeight": 5.8,
+        "phase": "after",
+        "role": "defense",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-07-baal",
@@ -772,8 +2657,16 @@
     "date": "M41.999",
     "sectorZh": "暗黑帝國東緣 // 巴爾星系",
     "factionId": "tyranids",
-    "coords": [20, 0.4, -24],
-    "cameraOffset": [-10, 26, 34],
+    "coords": [
+      20,
+      0.4,
+      -24
+    ],
+    "cameraOffset": [
+      -10,
+      26,
+      34
+    ],
     "epicSubtitleZh": "M41.999 聖血天使幾近覆滅：利維坦蟲潮包圍巴爾雙星，唯大裂隙與不屈艦隊奇蹟降臨救世。",
     "loreZh": "但丁集結幾乎所有聖血天使子團死守巴爾，對抗利維坦蟲巢艦隊的主力吞噬。直至大裂隙撕裂亞空間吞噬半數蟲群，且基里曼率原鑄艦隊趕抵才守住原體聖地。",
     "beforeNoteZh": "事件前：巴爾星系勉力抵禦利維坦蟲潮合圍。",
@@ -787,7 +2680,77 @@
       "localFactionId": "tyranids",
       "radius": 20,
       "weight": 1.65
-    }
+    },
+    "movements": [
+      {
+        "id": "mv-baal-leviathan",
+        "labelZh": "利維坦蟲巢遮天生物母艦群",
+        "factionId": "tyranids",
+        "from": [
+          42,
+          -16
+        ],
+        "to": [
+          20,
+          -24
+        ],
+        "arcHeight": 6.6,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-baal-ba",
+        "labelZh": "聖血天使諸子團聖詠集結艦隊",
+        "factionId": "imperium",
+        "from": [
+          28,
+          -32
+        ],
+        "to": [
+          20,
+          -24
+        ],
+        "arcHeight": 4.4,
+        "phase": "before",
+        "role": "defense",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-baal-khorne",
+        "labelZh": "卡班達恐虐惡魔突入薩庫拉衛星",
+        "factionId": "chaos",
+        "from": [
+          6,
+          -10
+        ],
+        "to": [
+          20,
+          -24
+        ],
+        "arcHeight": 5.8,
+        "phase": "after",
+        "role": "assault",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-baal-indomitus",
+        "labelZh": "基里曼不屈遠征天使解圍大艦隊",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          20,
+          -24
+        ],
+        "arcHeight": 9.2,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 2
+      }
+    ]
   },
   {
     "id": "ev-07-lions-gate",
@@ -800,8 +2763,16 @@
     "date": "M41.999",
     "sectorZh": "太陽星域核心 // 神聖泰拉皇宮",
     "factionId": "chaos",
-    "coords": [-15, 0.85, 3],
-    "cameraOffset": [6, 15, 21],
+    "coords": [
+      -15,
+      0.85,
+      3
+    ],
+    "cameraOffset": [
+      6,
+      15,
+      21
+    ],
     "epicSubtitleZh": "M41.999 血神降臨皇宮門前：大裂隙開啟瞬間星炬短暫熄滅，恐虐八十八萬惡魔直撲獅門太空站。",
     "loreZh": "伴隨大裂隙開啟與天文星炬十五日斷訊，恐虐血軍在王座世界泰拉內外憑空顯現攻打皇宮。初歸的基里曼率禁軍、寂靜修女與帝國之拳死戰擊退魔潮，重燃帝國士氣。",
     "beforeNoteZh": "事件前：泰拉本土萬年未遭地面入侵，皇宮防線僅例行警戒。",
@@ -815,7 +2786,60 @@
       "localFactionId": "imperium",
       "radius": 15,
       "weight": 1.85
-    }
+    },
+    "movements": [
+      {
+        "id": "mv-lionsgate-khorne",
+        "labelZh": "恐虐血軍強襲泰拉皇宮獅門",
+        "factionId": "chaos",
+        "from": [
+          -10,
+          -10
+        ],
+        "to": [
+          -15,
+          3
+        ],
+        "arcHeight": 5,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-lionsgate-custodes",
+        "labelZh": "禁軍與帝國海軍皇宮防衛反擊",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          -12,
+          -8
+        ],
+        "arcHeight": 4.4,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-lionsgate-rout",
+        "labelZh": "恐虐戰幫敗退逃離太陽星域",
+        "factionId": "chaos",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          -26,
+          -14
+        ],
+        "arcHeight": 5.8,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-07-fenris",
@@ -828,8 +2852,16 @@
     "date": "M41.999",
     "sectorZh": "朦朧星域北緣 // 芬里斯星系",
     "factionId": "chaos",
-    "coords": [-19, 0.4, -36],
-    "cameraOffset": [7, 25, 32],
+    "coords": [
+      -19,
+      0.4,
+      -36
+    ],
+    "cameraOffset": [
+      7,
+      25,
+      32
+    ],
     "epicSubtitleZh": "M41.999 魔原體馬格努斯復仇：巫師星球降臨芬里斯軌道，千子軍團對太空野狼展開萬年清算。",
     "loreZh": "赤紅馬格努斯藉亞空間異變將巫師之星直接召喚至芬里斯星系，引導混沌艦隊與惡魔圍攻狼牙堡。野狼雖付出慘重代價保住母星，卻也迎來銀河分裂的黎明。",
     "beforeNoteZh": "事件前：芬里斯星系作為太空野狼穩固的北方堡壘。",
@@ -843,7 +2875,60 @@
       "localFactionId": "chaos",
       "radius": 20,
       "weight": 1.75
-    }
+    },
+    "movements": [
+      {
+        "id": "mv-fenris-ts",
+        "labelZh": "馬格努斯與千子軍團詛咒魔艦",
+        "factionId": "chaos",
+        "from": [
+          -28,
+          -22
+        ],
+        "to": [
+          -19,
+          -36
+        ],
+        "arcHeight": 5.4,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-fenris-sw",
+        "labelZh": "太空野狼與暗黑天使聯合守禦艦隊",
+        "factionId": "imperium",
+        "from": [
+          -12,
+          -30
+        ],
+        "to": [
+          -19,
+          -36
+        ],
+        "arcHeight": 4,
+        "phase": "after",
+        "role": "defense",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-fenris-retreat",
+        "labelZh": "千子艦隊完成儀軌後撤回魔星",
+        "factionId": "chaos",
+        "from": [
+          -19,
+          -36
+        ],
+        "to": [
+          -28,
+          -22
+        ],
+        "arcHeight": 5.4,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-07-maelstrom-surge",
@@ -856,8 +2941,16 @@
     "date": "M41.999",
     "sectorZh": "銀河中央東側 // 大漩渦星域",
     "factionId": "chaos",
-    "coords": [12, 0.4, -6],
-    "cameraOffset": [-6, 44, 56],
+    "coords": [
+      12,
+      0.4,
+      -6
+    ],
+    "cameraOffset": [
+      -6,
+      44,
+      56
+    ],
     "epicSubtitleZh": "M41.999 休倫黑心的掠奪艦隊：大漩渦隨大裂隙全面擴張，無數帝國邊疆星區被血色海盜吞併。",
     "loreZh": "當卡迪亞淪陷引發銀河裂隙共振時，銀河中央的大漩渦亦劇烈膨脹並與裂隙合流。赤紅海盜軍閥休倫·黑心傾巢而出，將中央數百光年的帝國領空化為混沌私掠領地。",
     "beforeNoteZh": "事件前：大漩渦僅為帝國中央航道旁一處受監控的局部風暴區。",
@@ -866,14 +2959,71 @@
       "localFactionId": "imperium",
       "radius": 20,
       "weight": 1.3,
-      "seedMultipliers": { "7": 0.65 }
+      "seedMultipliers": {
+        "7": 0.65
+      }
     },
     "afterPreview": {
       "localFactionId": "chaos",
       "radius": 26,
       "weight": 1.85,
-      "seedMultipliers": { "7": 1.4 }
-    }
+      "seedMultipliers": {
+        "7": 1.4
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-mael-corsairs",
+        "labelZh": "休倫血色海盜劫掠戰列艦隊",
+        "factionId": "chaos",
+        "from": [
+          8,
+          -2
+        ],
+        "to": [
+          12,
+          -6
+        ],
+        "arcHeight": 3.4,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-mael-raid",
+        "labelZh": "紅海盜橫掃巧高里斯外圍航線",
+        "factionId": "chaos",
+        "from": [
+          12,
+          -6
+        ],
+        "to": [
+          28,
+          -2
+        ],
+        "arcHeight": 5.2,
+        "phase": "after",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-mael-imp",
+        "labelZh": "巴達布星區帝國封鎖巡防艦隊",
+        "factionId": "imperium",
+        "from": [
+          20,
+          14
+        ],
+        "to": [
+          12,
+          -6
+        ],
+        "arcHeight": 6,
+        "phase": "after",
+        "role": "defense",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-08-indomitus",
@@ -886,8 +3036,16 @@
     "date": "M42.000",
     "sectorZh": "太陽星域出發 // 聖域全域",
     "factionId": "imperium",
-    "coords": [-15, 0.5, 3],
-    "cameraOffset": [10, 68, 92],
+    "coords": [
+      -15,
+      0.5,
+      3
+    ],
+    "cameraOffset": [
+      10,
+      68,
+      92
+    ],
     "epicSubtitleZh": "M42.000 復仇之子甦醒：基里曼集結十萬原鑄星際戰士發動不屈遠征，力挽即將崩塌的帝國。",
     "loreZh": "在考爾與伊芙蕾妮協助下甦醒的攝政王羅伯特·基里曼返回神聖泰拉，組建九大不屈艦隊向聖域四方展開反攻，將數百個瀕臨陷落的星區從滅絕邊緣拉回。",
     "beforeNoteZh": "事件前：大裂隙初開導致聖域星區混亂潰散，防線四處告急。",
@@ -896,14 +3054,73 @@
       "localFactionId": "chaos",
       "radius": 24,
       "weight": 1.5,
-      "seedMultipliers": { "0": 0.85, "8": 1.25 }
+      "seedMultipliers": {
+        "0": 0.85,
+        "8": 1.25
+      }
     },
     "afterPreview": {
       "localFactionId": "imperium",
       "radius": 32,
       "weight": 1.9,
-      "seedMultipliers": { "0": 1.35, "8": 0.4 }
-    }
+      "seedMultipliers": {
+        "0": 1.35,
+        "8": 0.4
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-indomitus-chaos",
+        "labelZh": "大裂隙叛軍騷擾太陽星域邊界",
+        "factionId": "chaos",
+        "from": [
+          -22,
+          -12
+        ],
+        "to": [
+          -15,
+          3
+        ],
+        "arcHeight": 5.2,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-indomitus-primus",
+        "labelZh": "不屈遠征第一艦隊馳援奧特拉瑪",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          22,
+          24
+        ],
+        "arcHeight": 9,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-indomitus-tertius",
+        "labelZh": "不屈遠征第三艦隊北上維吉利亞斯",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          -13,
+          -18
+        ],
+        "arcHeight": 6.4,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 2
+      }
+    ]
   },
   {
     "id": "ev-08-plague-wars",
@@ -916,8 +3133,16 @@
     "date": "M42.012",
     "sectorZh": "極限星域 // 奧特拉瑪五百世界",
     "factionId": "chaos",
-    "coords": [22, 0.45, 24],
-    "cameraOffset": [-8, 27, 35],
+    "coords": [
+      22,
+      0.45,
+      24
+    ],
+    "cameraOffset": [
+      -8,
+      27,
+      35
+    ],
     "epicSubtitleZh": "M42.012 兄弟於納垢毒霧重逢：莫塔里安率死亡守衛入侵奧特拉瑪，在帕爾梅尼奧與基里曼死戰。",
     "loreZh": "死亡之主莫塔里安藉大裂隙之勢對奧特拉瑪發動「災星攻勢」。基里曼親率不屈艦隊回防家園，最終帝皇神力降臨焚燒納垢花園，迫使莫塔里安撤軍。",
     "beforeNoteZh": "事件前：死亡守衛的瘟疫艦隊於奧特拉瑪星區散布腐化。",
@@ -926,14 +3151,71 @@
       "localFactionId": "chaos",
       "radius": 18,
       "weight": 1.75,
-      "seedMultipliers": { "3": 0.7 }
+      "seedMultipliers": {
+        "3": 0.7
+      }
     },
     "afterPreview": {
       "localFactionId": "imperium",
       "radius": 21,
       "weight": 1.75,
-      "seedMultipliers": { "3": 1.35 }
-    }
+      "seedMultipliers": {
+        "3": 1.35
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-plague-dg",
+        "labelZh": "莫塔里安死亡守衛瘟疫大艦隊",
+        "factionId": "chaos",
+        "from": [
+          12,
+          0
+        ],
+        "to": [
+          22,
+          24
+        ],
+        "arcHeight": 7.4,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-plague-guilliman",
+        "labelZh": "基里曼重型反攻艦隊壓境奧特拉瑪",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          22,
+          24
+        ],
+        "arcHeight": 9,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-plague-retreat",
+        "labelZh": "瘟疫艦隊退入腐臭群星深處",
+        "factionId": "chaos",
+        "from": [
+          22,
+          24
+        ],
+        "to": [
+          12,
+          0
+        ],
+        "arcHeight": 7.4,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-08-nachmund",
@@ -946,8 +3228,16 @@
     "date": "M42.015",
     "sectorZh": "大裂隙西段 // 納克蒙德星區",
     "factionId": "imperium",
-    "coords": [-13, 0.5, -18],
-    "cameraOffset": [4, 15, 20],
+    "coords": [
+      -13,
+      0.5,
+      -18
+    ],
+    "cameraOffset": [
+      4,
+      15,
+      20
+    ],
     "epicSubtitleZh": "M42.015 穿越風暴的金色細絲：維吉利亞斯決戰保住納克蒙德走廊，為暗黑帝國保留一線生機。",
     "loreZh": "納克蒙德走廊是跨越 Cicatrix Maledictum 少數相對穩定的星際航道。儘管阿巴頓親率黑色軍團攻打維吉利亞斯，帝國仍艱難維持住這條連通南北的黃金細線。",
     "beforeNoteZh": "事件前：黑色軍團試圖封鎖納克蒙德，徹底切斷暗黑帝國支援。",
@@ -961,7 +3251,43 @@
       "localFactionId": "imperium",
       "radius": 13,
       "weight": 1.65
-    }
+    },
+    "movements": [
+      {
+        "id": "mv-nachmund-chaos",
+        "labelZh": "哈肯黑色軍團封鎖納克蒙德航口",
+        "factionId": "chaos",
+        "from": [
+          -24,
+          -20
+        ],
+        "to": [
+          -13,
+          -18
+        ],
+        "arcHeight": 4.2,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-nachmund-break",
+        "labelZh": "不屈遠征先鋒衝破金色細線走廊",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          -13,
+          -18
+        ],
+        "arcHeight": 6.4,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 2
+      }
+    ]
   },
   {
     "id": "ev-08-vigilus",
@@ -974,8 +3300,16 @@
     "date": "M42.020",
     "sectorZh": "納克蒙德門戶 // 維吉利亞斯哨站",
     "factionId": "imperium",
-    "coords": [-11, 0.5, -14],
-    "cameraOffset": [5, 15, 20],
+    "coords": [
+      -11,
+      0.5,
+      -14
+    ],
+    "cameraOffset": [
+      5,
+      15,
+      20
+    ],
     "epicSubtitleZh": "M42.020 聖域與暗面的咽喉：卡爾加對決戰帥阿巴頓，帝國以焦土死戰守住納克蒙德入口。",
     "loreZh": "維吉利亞斯扼守納克蒙德走廊南端出口，同時遭到基因竊取者教派、歐克極速狂魔與阿巴頓黑色軍團圍攻。馬爾涅烏斯·卡爾加親率大軍死戰並迫使復仇之魂號撤離。",
     "beforeNoteZh": "事件前：黑色軍團大艦隊正包圍維吉利亞斯試圖掐斷走廊。",
@@ -989,7 +3323,94 @@
       "localFactionId": "imperium",
       "radius": 14,
       "weight": 1.75
-    }
+    },
+    "movements": [
+      {
+        "id": "mv-vigilus-abaddon",
+        "labelZh": "阿巴頓復仇之魂強攻維吉利亞斯",
+        "factionId": "chaos",
+        "from": [
+          -24,
+          -20
+        ],
+        "to": [
+          -11,
+          -14
+        ],
+        "arcHeight": 4.6,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-vigilus-calgar",
+        "labelZh": "卡爾加帝國死守與反登艦群",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          -11,
+          -14
+        ],
+        "arcHeight": 5.8,
+        "phase": "before",
+        "role": "defense",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-vigilus-orks",
+        "labelZh": "速度Waaagh!獸人亂入戰區",
+        "factionId": "orks",
+        "from": [
+          -4,
+          -22
+        ],
+        "to": [
+          -11,
+          -14
+        ],
+        "arcHeight": 3.8,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-vigilus-eldar",
+        "labelZh": "靈族薩姆漢方舟牽制突擊",
+        "factionId": "aeldari",
+        "from": [
+          -36,
+          -12
+        ],
+        "to": [
+          -20,
+          -18
+        ],
+        "arcHeight": 4.8,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-vigilus-retreat",
+        "labelZh": "黑色軍團迫使撤回大裂隙陰影",
+        "factionId": "chaos",
+        "from": [
+          -11,
+          -14
+        ],
+        "to": [
+          -26,
+          -21
+        ],
+        "arcHeight": 4.8,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-08-pariah-crusade",
@@ -1002,8 +3423,16 @@
     "date": "M42.030",
     "sectorZh": "暴風與太陽交界 // 內菲利姆星區",
     "factionId": "necrons",
-    "coords": [-20, 0.4, 22],
-    "cameraOffset": [10, 44, 56],
+    "coords": [
+      -20,
+      0.4,
+      22
+    ],
+    "cameraOffset": [
+      10,
+      44,
+      56
+    ],
     "epicSubtitleZh": "M42.030 靈魂靜滯區擴散：不屈艦隊深入寂靜王黑石力場，與甦醒中的電青死靈爆發全面碰撞。",
     "loreZh": "不屈遠征第一艦隊在內菲利姆星區發現靈魂逐漸熄滅的異常現象，隨即遭遇寂靜王塞勒克的精銳王朝與「發光者」薩拉茲的試驗艦隊，展開科技與信仰的正面交鋒。",
     "beforeNoteZh": "事件前：帝國艦隊對南疆黑石寂靜區尚一無所知。",
@@ -1012,14 +3441,88 @@
       "localFactionId": "imperium",
       "radius": 20,
       "weight": 1.35,
-      "seedMultipliers": { "20": 0.5 }
+      "seedMultipliers": {
+        "20": 0.5
+      }
     },
     "afterPreview": {
       "localFactionId": "necrons",
       "radius": 22,
       "weight": 1.75,
-      "seedMultipliers": { "20": 1.45 }
-    }
+      "seedMultipliers": {
+        "20": 1.45
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-pariahcr-necron",
+        "labelZh": "靜默樞紐死靈高斯反撲艦隊",
+        "factionId": "necrons",
+        "from": [
+          -28,
+          30
+        ],
+        "to": [
+          -20,
+          22
+        ],
+        "arcHeight": 4.2,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-pariahcr-imp",
+        "labelZh": "不屈遠征十字軍靜默突擊艦隊",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          -20,
+          22
+        ],
+        "arcHeight": 5.6,
+        "phase": "before",
+        "role": "defense",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-pariahcr-lock",
+        "labelZh": "死靈帕里亞封鎖線擴大合圍",
+        "factionId": "necrons",
+        "from": [
+          -20,
+          22
+        ],
+        "to": [
+          -10,
+          24
+        ],
+        "arcHeight": 4,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-pariahcr-pull",
+        "labelZh": "十字軍重創艦群後撤整補",
+        "factionId": "imperium",
+        "from": [
+          -20,
+          22
+        ],
+        "to": [
+          -15,
+          3
+        ],
+        "arcHeight": 5.6,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-08-charadon",
@@ -1032,8 +3535,16 @@
     "date": "M42.025",
     "sectorZh": "東部極限邊疆 // 梅塔利卡鑄造星區",
     "factionId": "chaos",
-    "coords": [30, 0.4, 14],
-    "cameraOffset": [-8, 26, 34],
+    "coords": [
+      30,
+      0.4,
+      14
+    ],
+    "cameraOffset": [
+      -8,
+      26,
+      34
+    ],
     "epicSubtitleZh": "M42.025 鑄造世界陷落瘟疫：死亡守衛泰豐斯與貝拉可奪取梅塔利卡周邊，重創機械神教後勤。",
     "loreZh": "死亡守衛第一連連長泰豐斯率領膿瘡艦隊直撲重要鑄造世界梅塔利卡，並在黑影惡魔親王貝拉可暗助下擊潰騎士貴族防線，使機械神教被迫向不屈遠征緊急求援。",
     "beforeNoteZh": "事件前：梅塔利卡星區為帝國東方提供穩定泰坦與戰艦補給。",
@@ -1047,7 +3558,60 @@
       "localFactionId": "chaos",
       "radius": 20,
       "weight": 1.7
-    }
+    },
+    "movements": [
+      {
+        "id": "mv-charadon-typhus",
+        "labelZh": "泰豐斯疫病艦隊入侵察拉頓星區",
+        "factionId": "chaos",
+        "from": [
+          12,
+          0
+        ],
+        "to": [
+          30,
+          14
+        ],
+        "arcHeight": 6.4,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-charadon-wedge",
+        "labelZh": "死靈與渾沌混戰中疫病軍團突進",
+        "factionId": "chaos",
+        "from": [
+          30,
+          14
+        ],
+        "to": [
+          38,
+          12
+        ],
+        "arcHeight": 3.8,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-charadon-admech",
+        "labelZh": "機械修會鍛造世界聯合援軍",
+        "factionId": "imperium",
+        "from": [
+          22,
+          24
+        ],
+        "to": [
+          30,
+          14
+        ],
+        "arcHeight": 4.6,
+        "phase": "after",
+        "role": "defense",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-09-lion-return",
@@ -1060,8 +3624,16 @@
     "date": "M42.100+",
     "sectorZh": "暗黑帝國北境 // 獅王守護國",
     "factionId": "lion",
-    "coords": [-6, 0.5, -28],
-    "cameraOffset": [8, 48, 62],
+    "coords": [
+      -6,
+      0.5,
+      -28
+    ],
+    "cameraOffset": [
+      8,
+      48,
+      62
+    ],
     "epicSubtitleZh": "M42.100+ 森林行者甦醒：萊恩·艾爾莊森重現暗黑帝國，深森綠的守護國點亮星炬照不到的永夜北境。",
     "loreZh": "沉睡萬年的第一軍團原體萊恩·艾爾莊森自夢境般的森林行道步出，寬恕並收編流亡的墮天使「復起者」，在混沌肆虐的暗黑帝國建立起守護人類世界的秩序堡壘。",
     "beforeNoteZh": "事件前：北半暗黑帝國缺乏統一核心，人類世界在混沌與異形間孤立無援。",
@@ -1070,14 +3642,73 @@
       "localFactionId": "chaos",
       "radius": 22,
       "weight": 1.55,
-      "seedMultipliers": { "26": 0.15, "27": 0.15 }
+      "seedMultipliers": {
+        "26": 0.15,
+        "27": 0.15
+      }
     },
     "afterPreview": {
       "localFactionId": "lion",
       "radius": 28,
       "weight": 1.9,
-      "seedMultipliers": { "26": 1.35, "27": 1.3 }
-    }
+      "seedMultipliers": {
+        "26": 1.35,
+        "27": 1.3
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-lionret-chaos",
+        "labelZh": "暗黑帝國北境渾沌掠奪戰幫",
+        "factionId": "chaos",
+        "from": [
+          -22,
+          -22
+        ],
+        "to": [
+          -6,
+          -28
+        ],
+        "arcHeight": 4.8,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-lionret-sweep",
+        "labelZh": "獅王森林行道守護國展開艦隊",
+        "factionId": "lion",
+        "from": [
+          -6,
+          -28
+        ],
+        "to": [
+          12,
+          -32
+        ],
+        "arcHeight": 5.6,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-lionret-rout",
+        "labelZh": "混沌戰幫被驅逐出守護星區",
+        "factionId": "chaos",
+        "from": [
+          -6,
+          -28
+        ],
+        "to": [
+          -24,
+          -22
+        ],
+        "arcHeight": 5,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-09-wyrmwood",
@@ -1090,8 +3721,16 @@
     "date": "M42.100+",
     "sectorZh": "暗黑帝國 // 巨石要塞與溫爾伍德",
     "factionId": "lion",
-    "coords": [12, 0.5, -32],
-    "cameraOffset": [-5, 15, 21],
+    "coords": [
+      12,
+      0.5,
+      -32
+    ],
+    "cameraOffset": [
+      -5,
+      15,
+      21
+    ],
     "epicSubtitleZh": "M42.100+ 帝皇之盾對決恐虐魔原體：萊恩以忠誠之劍斬落安格朗，宣告暗黑天使全員重聚。",
     "loreZh": "嗜血狂戰的魔原體安格朗親率恐虐血軍摧毀珊瑚星並進逼墮落星球溫爾伍德。關鍵時刻萊恩·艾爾莊森持帝皇之盾與暗黑天使全團會師，當陣擊敗安格朗。",
     "beforeNoteZh": "事件前：恐虐紅天使在暗黑帝國掀起狂暴屠殺浪潮。",
@@ -1100,14 +3739,71 @@
       "localFactionId": "chaos",
       "radius": 12,
       "weight": 1.65,
-      "seedMultipliers": { "27": 0.35 }
+      "seedMultipliers": {
+        "27": 0.35
+      }
     },
     "afterPreview": {
       "localFactionId": "lion",
       "radius": 14,
       "weight": 1.85,
-      "seedMultipliers": { "27": 1.4 }
-    }
+      "seedMultipliers": {
+        "27": 1.4
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-wyrm-chaos",
+        "labelZh": "安格朗與瓦什托爾「苦艾星」邪艦",
+        "factionId": "chaos",
+        "from": [
+          -4,
+          -18
+        ],
+        "to": [
+          12,
+          -32
+        ],
+        "arcHeight": 6.2,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-wyrm-lion",
+        "labelZh": "獅王與暗黑天使復仇先鋒大艦隊",
+        "factionId": "lion",
+        "from": [
+          -6,
+          -28
+        ],
+        "to": [
+          12,
+          -32
+        ],
+        "arcHeight": 5.4,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-wyrm-retreat",
+        "labelZh": "邪神惡魔艦隊被斬首逐退",
+        "factionId": "chaos",
+        "from": [
+          12,
+          -32
+        ],
+        "to": [
+          2,
+          -16
+        ],
+        "arcHeight": 5.6,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-09-fourth-tyrannic",
@@ -1120,8 +3816,16 @@
     "date": "M42.100+",
     "sectorZh": "太平星域西疆 // 聖域腹地危機",
     "factionId": "tyranids",
-    "coords": [-40, 0.4, 24],
-    "cameraOffset": [18, 40, 64],
+    "coords": [
+      -40,
+      0.4,
+      24
+    ],
+    "cameraOffset": [
+      18,
+      40,
+      64
+    ],
     "epicSubtitleZh": "M42.100+ 來自銀河平面下方的包抄：利維坦巨型觸鬚自太陽星域西翼底層刺入聖域。",
     "loreZh": "當人們將目光聚焦於大裂隙與東方時，利維坦蟲巢艦隊的主體竟從銀河盤面下方繞行並自西方太平星域暴起發難，直接威脅神聖泰拉的西翼門戶。",
     "beforeNoteZh": "事件前：西方太平星域長期處於距離泰拉較近的安全後方。",
@@ -1130,14 +3834,71 @@
       "localFactionId": "imperium",
       "radius": 20,
       "weight": 1.4,
-      "seedMultipliers": { "24": 0.35 }
+      "seedMultipliers": {
+        "24": 0.35
+      }
     },
     "afterPreview": {
       "localFactionId": "tyranids",
       "radius": 26,
       "weight": 1.75,
-      "seedMultipliers": { "24": 1.45 }
-    }
+      "seedMultipliers": {
+        "24": 1.45
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-4th-tyr",
+        "labelZh": "利維坦西翼銀河下方包抄蟲群",
+        "factionId": "tyranids",
+        "from": [
+          -56,
+          36
+        ],
+        "to": [
+          -40,
+          24
+        ],
+        "arcHeight": 5.8,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-4th-solblade",
+        "labelZh": "帝國日刃特遣偵察攔截編隊",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          -40,
+          24
+        ],
+        "arcHeight": 8.2,
+        "phase": "before",
+        "role": "defense",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-4th-push",
+        "labelZh": "利維坦巨型蟲巢浪潮逼近太平洋星域",
+        "factionId": "tyranids",
+        "from": [
+          -40,
+          24
+        ],
+        "to": [
+          -24,
+          16
+        ],
+        "arcHeight": 5.2,
+        "phase": "after",
+        "role": "assault",
+        "fleetCount": 2
+      }
+    ]
   },
   {
     "id": "ev-09-arks-of-omen",
@@ -1150,8 +3911,16 @@
     "date": "M42.100+",
     "sectorZh": "暗黑帝國 // 巨石要塞移動軌道",
     "factionId": "chaos",
-    "coords": [-10, 1.45, -29],
-    "cameraOffset": [6, 25, 32],
+    "coords": [
+      -10,
+      1.45,
+      -29
+    ],
+    "cameraOffset": [
+      6,
+      25,
+      32
+    ],
     "epicSubtitleZh": "M42 惡魔半神瓦許托爾與阿巴頓合謀：巨大預兆方舟猛攻巨石要塞，試圖奪取上古卡利班鑰匙。",
     "loreZh": "惡魔鍛造大師瓦許托爾打造出無數改裝太空廢船「預兆方舟」，親率主力突襲暗黑天使移動堡壘巨石要塞。雖在貝拉可與帝國援軍干擾下撤退，卻成功拼湊出打開次元之鎖的關鍵。",
     "beforeNoteZh": "事件前：巨石要塞在暗黑帝國隱秘巡弋，尚未面臨瓦許托爾總攻。",
@@ -1165,7 +3934,60 @@
       "localFactionId": "lion",
       "radius": 20,
       "weight": 1.85
-    }
+    },
+    "movements": [
+      {
+        "id": "mv-arks-vashtorr",
+        "labelZh": "瓦什托爾預兆方舟圍攻巨石要塞",
+        "factionId": "chaos",
+        "from": [
+          -22,
+          -22
+        ],
+        "to": [
+          -10,
+          -29
+        ],
+        "arcHeight": 4.6,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-arks-lion",
+        "labelZh": "獅王艾爾莊森與聖血天使突擊解圍",
+        "factionId": "lion",
+        "from": [
+          20,
+          -24
+        ],
+        "to": [
+          -10,
+          -29
+        ],
+        "arcHeight": 8.4,
+        "phase": "after",
+        "role": "reinforce",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-arks-retreat",
+        "labelZh": "災厄方舟艦隊被迫轉進遠遁",
+        "factionId": "chaos",
+        "from": [
+          -10,
+          -29
+        ],
+        "to": [
+          -26,
+          -22
+        ],
+        "arcHeight": 4.8,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-09-pariah-escalation",
@@ -1178,8 +4000,16 @@
     "date": "M42.100+",
     "sectorZh": "銀河南疆 // 內菲利姆深層死域",
     "factionId": "necrons",
-    "coords": [-18, 0.4, 28],
-    "cameraOffset": [10, 44, 56],
+    "coords": [
+      -18,
+      0.4,
+      28
+    ],
+    "cameraOffset": [
+      10,
+      44,
+      56
+    ],
     "epicSubtitleZh": "M42 考爾與寂靜王的禁斷科技對決：電青黑石陣列全面啟動，伊莫特克亦揮師挑戰王權。",
     "loreZh": "貝利撒留·考爾動用黑石反制裝置深入帕里亞樞紐與寂靜王正面對峙，同時風暴領主伊莫特克因不滿塞勒克方針而發動死靈內戰，使南疆陷入帝國、機械教與兩大王朝的三方混戰。",
     "beforeNoteZh": "事件前：帕里亞樞紐仍處於寂靜王低調測試階段。",
@@ -1188,14 +4018,88 @@
       "localFactionId": "imperium",
       "radius": 20,
       "weight": 1.35,
-      "seedMultipliers": { "20": 0.7 }
+      "seedMultipliers": {
+        "20": 0.7
+      }
     },
     "afterPreview": {
       "localFactionId": "necrons",
       "radius": 25,
       "weight": 1.85,
-      "seedMultipliers": { "20": 1.5 }
-    }
+      "seedMultipliers": {
+        "20": 1.5
+      }
+    },
+    "movements": [
+      {
+        "id": "mv-pariahesc-nec",
+        "labelZh": "寂靜王與伊莫泰克雙重死靈艦隊",
+        "factionId": "necrons",
+        "from": [
+          -8,
+          36
+        ],
+        "to": [
+          -18,
+          28
+        ],
+        "arcHeight": 4.2,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-pariahesc-imp",
+        "labelZh": "不屈遠征太陽戰鬥群援軍",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          -18,
+          28
+        ],
+        "arcHeight": 7,
+        "phase": "before",
+        "role": "defense",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-pariahesc-arc",
+        "labelZh": "黑石高斯靜默疆域北擴",
+        "factionId": "necrons",
+        "from": [
+          -18,
+          28
+        ],
+        "to": [
+          -14,
+          16
+        ],
+        "arcHeight": 4.4,
+        "phase": "after",
+        "role": "assault",
+        "fleetCount": 1
+      },
+      {
+        "id": "mv-pariahesc-retreat",
+        "labelZh": "人類帝國前衛迫退至太陽外環",
+        "factionId": "imperium",
+        "from": [
+          -18,
+          28
+        ],
+        "to": [
+          -15,
+          8
+        ],
+        "arcHeight": 5.4,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   },
   {
     "id": "ev-09-bastior",
@@ -1208,8 +4112,16 @@
     "date": "M42.100+",
     "sectorZh": "太平星域東緣 // 巴斯提奧爾防線",
     "factionId": "tyranids",
-    "coords": [-30, 0.4, 18],
-    "cameraOffset": [8, 25, 32],
+    "coords": [
+      -30,
+      0.4,
+      18
+    ],
+    "cameraOffset": [
+      8,
+      25,
+      32
+    ],
     "epicSubtitleZh": "M42 距離泰拉僅一步之遙：極限戰士與太陽星域防線於奧格拉姆浴血阻截利維坦先鋒。",
     "loreZh": "當利維坦蟲巢艦隊自西翼深入聖域腹地，帝國以巴斯提奧爾星區構築通往神聖泰拉前的最後盾牌。奧格拉姆世界化為焦土，帝國以慘烈犧牲為銀河西線爭取喘息空間。",
     "beforeNoteZh": "事件前：巴斯提奧爾尚屬於泰拉外圍穩固的防禦盾帶。",
@@ -1223,6 +4135,76 @@
       "localFactionId": "tyranids",
       "radius": 20,
       "weight": 1.75
-    }
+    },
+    "movements": [
+      {
+        "id": "mv-bastior-tyr",
+        "labelZh": "利維坦聖所戰線強襲大蟲群",
+        "factionId": "tyranids",
+        "from": [
+          -46,
+          32
+        ],
+        "to": [
+          -30,
+          18
+        ],
+        "arcHeight": 5.8,
+        "phase": "before",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-bastior-sol",
+        "labelZh": "太陽領主萊昂圖斯「日刃」鐵壁",
+        "factionId": "imperium",
+        "from": [
+          -15,
+          3
+        ],
+        "to": [
+          -30,
+          18
+        ],
+        "arcHeight": 6.4,
+        "phase": "before",
+        "role": "defense",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-bastior-breach",
+        "labelZh": "突破聖所衛星線後蟲群東進",
+        "factionId": "tyranids",
+        "from": [
+          -30,
+          18
+        ],
+        "to": [
+          -20,
+          12
+        ],
+        "arcHeight": 4.5,
+        "phase": "after",
+        "role": "assault",
+        "fleetCount": 2
+      },
+      {
+        "id": "mv-bastior-pull",
+        "labelZh": "日刃防線有序撤回泰拉中樞守禦",
+        "factionId": "imperium",
+        "from": [
+          -30,
+          18
+        ],
+        "to": [
+          -15,
+          3
+        ],
+        "arcHeight": 6.4,
+        "phase": "after",
+        "role": "retreat",
+        "fleetCount": 1
+      }
+    ]
   }
 ]

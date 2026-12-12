@@ -130,6 +130,12 @@ function bootstrap(): void {
         audioEngine.playHoverBeep();
       }
     },
+    onHoverFleet: (info, screenX, screenY, isNewHover) => {
+      if (isNewHover) {
+        audioEngine.playHoverBeep();
+      }
+      ui.setFleetTooltip(info, screenX, screenY);
+    },
     onNihilusHoverChange: (active) => {
       ui.setNihilusGlitch(active);
       audioEngine.setWarpStaticActive(active);

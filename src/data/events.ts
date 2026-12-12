@@ -3,6 +3,20 @@ import { FactionId } from './factions';
 
 export type EventPreviewMode = 'before' | 'after';
 export type EventScope = 'system' | 'subsector' | 'sector' | 'galactic';
+export type FleetMovementPhase = 'before' | 'after' | 'both';
+export type FleetMovementRole = 'assault' | 'defense' | 'reinforce' | 'retreat';
+
+export interface EventFleetMovement {
+  id: string;
+  labelZh: string;
+  factionId: FactionId;
+  from: [number, number];
+  to: [number, number];
+  arcHeight: number;
+  phase: FleetMovementPhase;
+  role: FleetMovementRole;
+  fleetCount?: number;
+}
 
 export interface EventTerritoryPreview {
   localFactionId: FactionId;
@@ -30,6 +44,7 @@ export interface HistoricalEvent {
   afterNoteZh: string;
   beforePreview: EventTerritoryPreview;
   afterPreview: EventTerritoryPreview;
+  movements?: EventFleetMovement[];
 }
 
 export const EVENTS: readonly HistoricalEvent[] = eventsRaw as unknown as HistoricalEvent[];
